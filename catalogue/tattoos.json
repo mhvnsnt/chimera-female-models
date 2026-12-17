@@ -1,0 +1,5406 @@
+{
+ "00694392": {
+  "char": "lucia",
+  "name": "Goldfish & Koi",
+  "style": null,
+  "group": "7195ba91",
+  "parlour_only": true
+ },
+ "00875c50": {
+  "char": "lucia",
+  "name": "Unlock My Heart",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "009af4d0": {
+  "char": "lucia",
+  "name": "Flower",
+  "style": "Colored",
+  "group": "489b25b7",
+  "parlour_only": false
+ },
+ "012eb1e9": {
+  "char": "lucia",
+  "name": "Sakura Branch",
+  "style": "Shaded",
+  "group": "ed538a4a",
+  "parlour_only": false
+ },
+ "014e455e": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "5e7a9478",
+  "parlour_only": false
+ },
+ "01b8431e": {
+  "char": "jason",
+  "name": "Chained Three-Eyed Dog",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "023cb8c1": {
+  "char": "jason",
+  "name": "Lips",
+  "style": "Colored",
+  "group": "3c4b94d2",
+  "parlour_only": false
+ },
+ "0274b368": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "b44b0c94",
+  "parlour_only": false
+ },
+ "02a95f3b": {
+  "char": "lucia",
+  "name": "Rose",
+  "style": "Shaded",
+  "group": "e86d1601",
+  "parlour_only": false
+ },
+ "02c0568e": {
+  "char": "jason",
+  "name": "Unnatural Death Patchwork",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "03025214": {
+  "char": "jason",
+  "name": "Sailor Knot",
+  "style": "Colored",
+  "group": "bdaccaac",
+  "parlour_only": false
+ },
+ "0366c929": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "b44b0c94",
+  "parlour_only": false
+ },
+ "0378e43c": {
+  "char": "lucia",
+  "name": "Cyber Glyph Gunner",
+  "style": null,
+  "group": "3300da0b",
+  "parlour_only": true
+ },
+ "037e300b": {
+  "char": "lucia",
+  "name": "Feather",
+  "style": "Outline",
+  "group": "5a2248c5",
+  "parlour_only": false
+ },
+ "04465ce7": {
+  "char": "lucia",
+  "name": "Mia",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "0499cce3": {
+  "char": "jason",
+  "name": "Medusa",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "04db3efd": {
+  "char": "lucia",
+  "name": "Flames",
+  "style": "Outline",
+  "group": "de702a43",
+  "parlour_only": false
+ },
+ "04ed641e": {
+  "char": "lucia",
+  "name": "Buena Suerte, Mala Suerte",
+  "style": null,
+  "group": "dbc181ad",
+  "parlour_only": true
+ },
+ "051361f0": {
+  "char": "jason",
+  "name": "Honor Among Thieves",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "0539d7b1": {
+  "char": "jason",
+  "name": "Matador",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "05d775b1": {
+  "char": "lucia",
+  "name": "Sad Jester",
+  "style": "Colored",
+  "group": "f669b663",
+  "parlour_only": false
+ },
+ "06c55c6c": {
+  "char": "jason",
+  "name": "Embellished Dollar Sign",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "06efa773": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "89aecc73",
+  "parlour_only": false
+ },
+ "0703e410": {
+  "char": "lucia",
+  "name": "Leaves",
+  "style": "Shaded",
+  "group": "56e29ca6",
+  "parlour_only": false
+ },
+ "072d35cc": {
+  "char": "jason",
+  "name": "Twin Scorpions",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "074691bc": {
+  "char": "lucia",
+  "name": "Butterfly Floral",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "075eb3a2": {
+  "char": "lucia",
+  "name": "Martini",
+  "style": "Colored",
+  "group": "30c1a774",
+  "parlour_only": false
+ },
+ "07c20c0b": {
+  "char": "lucia",
+  "name": "Make It Rain",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "07d29494": {
+  "char": "jason",
+  "name": "Anchor",
+  "style": "Colored",
+  "group": "a4ecfa93",
+  "parlour_only": false
+ },
+ "081dde99": {
+  "char": "lucia",
+  "name": "Love is Thicker Than Blood",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "08683747": {
+  "char": "lucia",
+  "name": "Cherries",
+  "style": "Outline",
+  "group": "f58ed474",
+  "parlour_only": false
+ },
+ "087f0169": {
+  "char": "lucia",
+  "name": "Por Mi Familia Me Sacrificar\u00e9",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "092396e0": {
+  "char": "jason",
+  "name": "Snake",
+  "style": "Shaded",
+  "group": "c6903d04",
+  "parlour_only": false
+ },
+ "0925823d": {
+  "char": "jason",
+  "name": "Rose",
+  "style": "Outline",
+  "group": "d4e1ca09",
+  "parlour_only": false
+ },
+ "09384329": {
+  "char": "lucia",
+  "name": "Reaper with Peacock",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "094e8ca1": {
+  "char": "lucia",
+  "name": "Soy Como Soy",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "095f2de5": {
+  "char": "jason",
+  "name": "Against All Odds",
+  "style": null,
+  "group": "c6482165",
+  "parlour_only": false
+ },
+ "09b5d153": {
+  "char": "lucia",
+  "name": "Live Every Day",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "09e8ad42": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "89aecc73",
+  "parlour_only": false
+ },
+ "0b405a7c": {
+  "char": "jason",
+  "name": "Griffin Range Adept",
+  "style": null,
+  "group": "89aecc73",
+  "parlour_only": false
+ },
+ "0d478648": {
+  "char": "jason",
+  "name": "In Case of Doubt, Attack",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "0d7d648c": {
+  "char": "lucia",
+  "name": "Lotus",
+  "style": "Shaded",
+  "group": "c3fb9ed2",
+  "parlour_only": false
+ },
+ "0de8325e": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "75fa1763",
+  "parlour_only": false
+ },
+ "0e5568f5": {
+  "char": "lucia",
+  "name": "Cherub",
+  "style": "Colored",
+  "group": "49015b91",
+  "parlour_only": false
+ },
+ "0e9bf06c": {
+  "char": "jason",
+  "name": "Bubblegum Sidekicks",
+  "style": null,
+  "group": "7195ba91",
+  "parlour_only": true
+ },
+ "0ea92d24": {
+  "char": "lucia",
+  "name": "Skull & Crossbones",
+  "style": "Colored",
+  "group": "7e88c311",
+  "parlour_only": false
+ },
+ "0ed5fde4": {
+  "char": "lucia",
+  "name": "Flower Line",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "0fe089e9": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "a56efbfa",
+  "parlour_only": false
+ },
+ "102e3dbe": {
+  "char": "jason",
+  "name": "Flyin' Brian",
+  "style": null,
+  "group": "c6482165",
+  "parlour_only": false
+ },
+ "1086a4e8": {
+  "char": "jason",
+  "name": "Life & Death Patchwork",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "10dd7bdb": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "38eb6191",
+  "parlour_only": false
+ },
+ "10f874c7": {
+  "char": "jason",
+  "name": "Pierced Torso",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "1102753a": {
+  "char": "jason",
+  "name": "Winged Skull",
+  "style": "Shaded",
+  "group": "787a3347",
+  "parlour_only": false
+ },
+ "11071ba2": {
+  "char": "lucia",
+  "name": "Sin Miedo",
+  "style": "Shaded",
+  "group": "8c06568f",
+  "parlour_only": false
+ },
+ "125e4a37": {
+  "char": "jason",
+  "name": "Significant Other",
+  "style": null,
+  "group": "5e7a9478",
+  "parlour_only": false
+ },
+ "13636eb5": {
+  "char": "jason",
+  "name": "Skull & Dagger",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "137f69c0": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "5e7a9478",
+  "parlour_only": false
+ },
+ "13852c62": {
+  "char": "lucia",
+  "name": "Lovely Butterfly",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "14013af3": {
+  "char": "jason",
+  "name": "Exploder",
+  "style": null,
+  "group": "38eb6191",
+  "parlour_only": false
+ },
+ "14491965": {
+  "char": "jason",
+  "name": "Seahorse",
+  "style": "Colored",
+  "group": "480705c2",
+  "parlour_only": false
+ },
+ "151818ed": {
+  "char": "lucia",
+  "name": "Touching Hands",
+  "style": null,
+  "group": "02506b97",
+  "parlour_only": true
+ },
+ "1537f67f": {
+  "char": "jason",
+  "name": "Sailor Knot",
+  "style": "Shaded",
+  "group": "bdaccaac",
+  "parlour_only": false
+ },
+ "156e44d1": {
+  "char": "jason",
+  "name": "Duality Patchwork",
+  "style": null,
+  "group": "dbc181ad",
+  "parlour_only": true
+ },
+ "1626f86a": {
+  "char": "jason",
+  "name": "City Lady",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "1650852d": {
+  "char": "jason",
+  "name": "Giddy Up",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "1681dc8f": {
+  "char": "lucia",
+  "name": "Sakura Branch",
+  "style": "Outline",
+  "group": "ed538a4a",
+  "parlour_only": false
+ },
+ "16977595": {
+  "char": "jason",
+  "name": "Gentleman Skull",
+  "style": "Colored",
+  "group": "ff3c4b59",
+  "parlour_only": false
+ },
+ "16aa589b": {
+  "char": "jason",
+  "name": "Reaper Head",
+  "style": "Colored",
+  "group": "b4d29989",
+  "parlour_only": false
+ },
+ "16e7626d": {
+  "char": "lucia",
+  "name": "Skulls & Roses",
+  "style": null,
+  "group": "7195ba91",
+  "parlour_only": true
+ },
+ "16ee21d2": {
+  "char": "lucia",
+  "name": "Maiden Mandala",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "1828048e": {
+  "char": "jason",
+  "name": "Skull & Crossbones",
+  "style": "Outline",
+  "group": "b5cc5807",
+  "parlour_only": false
+ },
+ "18a6b84d": {
+  "char": "jason",
+  "name": "Butterfly Lady",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "19393658": {
+  "char": "lucia",
+  "name": "Dagger Through Hearts",
+  "style": "Colored",
+  "group": "ce966a04",
+  "parlour_only": false
+ },
+ "1a63fce2": {
+  "char": "jason",
+  "name": "Fire Clover",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "1ae720c5": {
+  "char": "jason",
+  "name": "Spider Web",
+  "style": "Outline",
+  "group": "3159a2f0",
+  "parlour_only": false
+ },
+ "1af9a087": {
+  "char": "jason",
+  "name": "Scorpion",
+  "style": "Outline",
+  "group": "93b2d746",
+  "parlour_only": false
+ },
+ "1b4b89d4": {
+  "char": "jason",
+  "name": "Patriot Beer",
+  "style": "Colored",
+  "group": "057ca153",
+  "parlour_only": false
+ },
+ "1d0ac77c": {
+  "char": "jason",
+  "name": "Eagle",
+  "style": "Outline",
+  "group": "dd80b183",
+  "parlour_only": false
+ },
+ "1d164075": {
+  "char": "lucia",
+  "name": "Crazy Young Minds Break",
+  "style": null,
+  "group": "02506b97",
+  "parlour_only": true
+ },
+ "1d2561b9": {
+  "char": "jason",
+  "name": "Medusa's Gaze",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "1d4dfe97": {
+  "char": "lucia",
+  "name": "Griffin Range Adept",
+  "style": null,
+  "group": "89aecc73",
+  "parlour_only": false
+ },
+ "1da20708": {
+  "char": "jason",
+  "name": "Skewered Skulls",
+  "style": null,
+  "group": "02506b97",
+  "parlour_only": true
+ },
+ "1db2e362": {
+  "char": "lucia",
+  "name": "Gator Girl",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "1e1dc398": {
+  "char": "lucia",
+  "name": "Dotted Fan",
+  "style": "Shaded",
+  "group": "a599faba",
+  "parlour_only": false
+ },
+ "1e61ab1c": {
+  "char": "lucia",
+  "name": "Angel Wings",
+  "style": "Outline",
+  "group": "e09db945",
+  "parlour_only": false
+ },
+ "1f3c29c6": {
+  "char": "lucia",
+  "name": "Sitting Mermaid",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "2001a770": {
+  "char": "lucia",
+  "name": "Wild Child Patchwork",
+  "style": null,
+  "group": "7195ba91",
+  "parlour_only": true
+ },
+ "20989039": {
+  "char": "jason",
+  "name": "Swallow",
+  "style": "Outline",
+  "group": "9d9c9403",
+  "parlour_only": false
+ },
+ "20eeff4c": {
+  "char": "lucia",
+  "name": "Fire-Breathing Dragon",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "21219c0d": {
+  "char": "jason",
+  "name": "Geometric Line",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "213e2d8d": {
+  "char": "lucia",
+  "name": "Demise of Venus",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "213ff7c6": {
+  "char": "lucia",
+  "name": "Flames",
+  "style": "Colored",
+  "group": "de702a43",
+  "parlour_only": false
+ },
+ "2155045d": {
+  "char": "lucia",
+  "name": "Impaled Snake",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "216ded8c": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "5e7a9478",
+  "parlour_only": false
+ },
+ "217152b4": {
+  "char": "lucia",
+  "name": "Skull & Crossbones",
+  "style": "Shaded",
+  "group": "7e88c311",
+  "parlour_only": false
+ },
+ "2179cf81": {
+  "char": "lucia",
+  "name": "Romantic Lady",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "226e8a8f": {
+  "char": "lucia",
+  "name": "Palm Tree",
+  "style": "Outline",
+  "group": "f0e5789f",
+  "parlour_only": false
+ },
+ "229a0ef7": {
+  "char": "jason",
+  "name": "Target This",
+  "style": null,
+  "group": "309656d7",
+  "parlour_only": false
+ },
+ "22f3ec5e": {
+  "char": "lucia",
+  "name": "Cherries",
+  "style": "Colored",
+  "group": "f58ed474",
+  "parlour_only": false
+ },
+ "230011e1": {
+  "char": "jason",
+  "name": "Gorilla",
+  "style": "Shaded",
+  "group": "090cf361",
+  "parlour_only": false
+ },
+ "2348b0df": {
+  "char": "jason",
+  "name": "Princess Robot Bubblegum",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "245b35bb": {
+  "char": "jason",
+  "name": "Winged Heart",
+  "style": null,
+  "group": "75bfc66b",
+  "parlour_only": true
+ },
+ "24988d7d": {
+  "char": "lucia",
+  "name": "The Final Reveal",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "24d1f165": {
+  "char": "jason",
+  "name": "Manhunt",
+  "style": null,
+  "group": "f409cb44",
+  "parlour_only": false
+ },
+ "24f54586": {
+  "char": "jason",
+  "name": "Reaper & Raven",
+  "style": "Shaded",
+  "group": "8beb8662",
+  "parlour_only": false
+ },
+ "26738173": {
+  "char": "jason",
+  "name": "Parrot",
+  "style": "Colored",
+  "group": "3bf3592d",
+  "parlour_only": false
+ },
+ "26fbdecd": {
+  "char": "jason",
+  "name": "Wings of Freedom",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "2780d3fa": {
+  "char": "jason",
+  "name": "Cobra",
+  "style": "Outline",
+  "group": "66c38bd8",
+  "parlour_only": false
+ },
+ "27aeeb44": {
+  "char": "lucia",
+  "name": "Queen of Thorns",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "27cfca85": {
+  "char": "lucia",
+  "name": "Stars",
+  "style": "Outline",
+  "group": "07ad4aeb",
+  "parlour_only": false
+ },
+ "28191972": {
+  "char": "jason",
+  "name": "Bulldog",
+  "style": "Outline",
+  "group": "fd5a3923",
+  "parlour_only": false
+ },
+ "28318d32": {
+  "char": "lucia",
+  "name": "Hello, Old Friend",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "285ef9cc": {
+  "char": "lucia",
+  "name": "Feather",
+  "style": "Colored",
+  "group": "5a2248c5",
+  "parlour_only": false
+ },
+ "28636d7e": {
+  "char": "jason",
+  "name": "Crime of Passion",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "2883b2c5": {
+  "char": "jason",
+  "name": "Flame Dagger Patchwork",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "29220527": {
+  "char": "lucia",
+  "name": "Mandala Blackout",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "2937fa56": {
+  "char": "jason",
+  "name": "In This Life",
+  "style": null,
+  "group": "2c6f1547",
+  "parlour_only": false
+ },
+ "29ea2812": {
+  "char": "jason",
+  "name": "Skull & Crossbones",
+  "style": "Shaded",
+  "group": "b5cc5807",
+  "parlour_only": false
+ },
+ "2a2657a0": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "5e7a9478",
+  "parlour_only": false
+ },
+ "2a323994": {
+  "char": "lucia",
+  "name": "Tribal Butterfly",
+  "style": "Shaded",
+  "group": "bb803e3b",
+  "parlour_only": false
+ },
+ "2b05e43e": {
+  "char": "lucia",
+  "name": "Celestial",
+  "style": "Shaded",
+  "group": "fcd54961",
+  "parlour_only": false
+ },
+ "2b0c88a7": {
+  "char": "lucia",
+  "name": "Death's Head",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "2b721dd4": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "f4da0d43",
+  "parlour_only": false
+ },
+ "2b753a33": {
+  "char": "jason",
+  "name": "Flowering Skulls",
+  "style": null,
+  "group": "3300da0b",
+  "parlour_only": true
+ },
+ "2b8c91bb": {
+  "char": "lucia",
+  "name": "Dual Hearts",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "2b8f7245": {
+  "char": "lucia",
+  "name": "Against All Odds",
+  "style": null,
+  "group": "c6482165",
+  "parlour_only": false
+ },
+ "2bf2cd45": {
+  "char": "jason",
+  "name": "Liberty Or Death",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "2c5831d5": {
+  "char": "lucia",
+  "name": "Fighting Panthers",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "2cb625ba": {
+  "char": "lucia",
+  "name": "Cherub",
+  "style": "Outline",
+  "group": "49015b91",
+  "parlour_only": false
+ },
+ "2d1479a3": {
+  "char": "lucia",
+  "name": "Significant Other",
+  "style": null,
+  "group": "5e7a9478",
+  "parlour_only": false
+ },
+ "2d1e7d52": {
+  "char": "lucia",
+  "name": "Butterfly",
+  "style": "Outline",
+  "group": "9d2df35b",
+  "parlour_only": false
+ },
+ "2d36f97e": {
+  "char": "jason",
+  "name": "Enamored Wolf",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "2d6d4fcc": {
+  "char": "lucia",
+  "name": "Twin Tigers",
+  "style": "Shaded",
+  "group": "720d2b42",
+  "parlour_only": false
+ },
+ "2dca0e79": {
+  "char": "jason",
+  "name": "Tiger",
+  "style": "Colored",
+  "group": "11c6a55d",
+  "parlour_only": false
+ },
+ "2de69034": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "b44b0c94",
+  "parlour_only": false
+ },
+ "2de7915b": {
+  "char": "lucia",
+  "name": "Scorpion",
+  "style": "Colored",
+  "group": "6ee31f67",
+  "parlour_only": false
+ },
+ "2e594b0b": {
+  "char": "lucia",
+  "name": "Angel Wings",
+  "style": "Shaded",
+  "group": "e09db945",
+  "parlour_only": false
+ },
+ "2e85dbf0": {
+  "char": "lucia",
+  "name": "Heart Switchblade",
+  "style": null,
+  "group": "7195ba91",
+  "parlour_only": true
+ },
+ "2ec820b7": {
+  "char": "lucia",
+  "name": "Tomorrow",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "2eec8a83": {
+  "char": "jason",
+  "name": "Four Suits",
+  "style": "Outline",
+  "group": "3f5b2e4f",
+  "parlour_only": false
+ },
+ "2f55fe3e": {
+  "char": "jason",
+  "name": "Deathly Weapons",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "2fa07e25": {
+  "char": "lucia",
+  "name": "Pop Trio",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "2fd7bd5d": {
+  "char": "lucia",
+  "name": "Cyber Glyph Butterfly",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "2fdc6715": {
+  "char": "lucia",
+  "name": "Dotted Fan",
+  "style": "Colored",
+  "group": "a599faba",
+  "parlour_only": false
+ },
+ "2fdfe664": {
+  "char": "jason",
+  "name": "Vice City Graphic",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "312ffbf3": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "89aecc73",
+  "parlour_only": false
+ },
+ "318c5a7d": {
+  "char": "jason",
+  "name": "Irezumi Waves",
+  "style": "Colored",
+  "group": "f4a21431",
+  "parlour_only": false
+ },
+ "322d7907": {
+  "char": "lucia",
+  "name": "Aim and Fire",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "3245c896": {
+  "char": "jason",
+  "name": "Love Me Nots",
+  "style": null,
+  "group": "02506b97",
+  "parlour_only": true
+ },
+ "3253f479": {
+  "char": "lucia",
+  "name": "Skull & Crossbones",
+  "style": "Outline",
+  "group": "7e88c311",
+  "parlour_only": false
+ },
+ "32bc030e": {
+  "char": "jason",
+  "name": "Husky Girl",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "32efe17b": {
+  "char": "jason",
+  "name": "Reaper & Raven",
+  "style": "Outline",
+  "group": "8beb8662",
+  "parlour_only": false
+ },
+ "331e200d": {
+  "char": "jason",
+  "name": "Wreath",
+  "style": "Outline",
+  "group": "9d154d21",
+  "parlour_only": false
+ },
+ "332c06ce": {
+  "char": "jason",
+  "name": "Smoking Revolver & Dice",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "33a89ae9": {
+  "char": "jason",
+  "name": "Kaleidoscope Mandala",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "33b35372": {
+  "char": "lucia",
+  "name": "Maneki-neko",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "34058d07": {
+  "char": "lucia",
+  "name": "Martini",
+  "style": "Outline",
+  "group": "30c1a774",
+  "parlour_only": false
+ },
+ "34f32b70": {
+  "char": "jason",
+  "name": "Tiered Mandala",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "34f8bfde": {
+  "char": "lucia",
+  "name": "Do It Anyway",
+  "style": "Outline",
+  "group": "3415b36e",
+  "parlour_only": false
+ },
+ "355feea5": {
+  "char": "lucia",
+  "name": "Dagger Through Hearts",
+  "style": "Outline",
+  "group": "ce966a04",
+  "parlour_only": false
+ },
+ "35be83ca": {
+  "char": "lucia",
+  "name": "Samurai Sword",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "35e91cde": {
+  "char": "lucia",
+  "name": "Blossoming Snake",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "35fd3442": {
+  "char": "lucia",
+  "name": "Crane",
+  "style": "Shaded",
+  "group": "5c387a12",
+  "parlour_only": false
+ },
+ "3690f1f2": {
+  "char": "jason",
+  "name": "Blood, Sweat, and Fears",
+  "style": null,
+  "group": "7195ba91",
+  "parlour_only": true
+ },
+ "36a492f0": {
+  "char": "lucia",
+  "name": "Snake",
+  "style": "Colored",
+  "group": "5945d807",
+  "parlour_only": false
+ },
+ "36b1c3b5": {
+  "char": "lucia",
+  "name": "Ornate Symbol",
+  "style": "Outline",
+  "group": "cfe66a32",
+  "parlour_only": false
+ },
+ "36d983ed": {
+  "char": "jason",
+  "name": "Scythe",
+  "style": "Colored",
+  "group": "44d49ae9",
+  "parlour_only": false
+ },
+ "371a0c42": {
+  "char": "jason",
+  "name": "Switchblade",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "38379935": {
+  "char": "jason",
+  "name": "One Last Kiss",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "384ff72e": {
+  "char": "jason",
+  "name": "Panther Head",
+  "style": null,
+  "group": "75bfc66b",
+  "parlour_only": true
+ },
+ "39612bbd": {
+  "char": "jason",
+  "name": "Momentos de Suerte",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "3967f6ca": {
+  "char": "jason",
+  "name": "Demoness",
+  "style": null,
+  "group": "5e7a9478",
+  "parlour_only": false
+ },
+ "3a811293": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "89aecc73",
+  "parlour_only": false
+ },
+ "3a818339": {
+  "char": "lucia",
+  "name": "Celestial",
+  "style": "Outline",
+  "group": "fcd54961",
+  "parlour_only": false
+ },
+ "3aef1ea1": {
+  "char": "jason",
+  "name": "Blowing Smoke",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "3b162313": {
+  "char": "jason",
+  "name": "Cowgirl",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "3b22eb37": {
+  "char": "lucia",
+  "name": "Twin Tigers",
+  "style": "Colored",
+  "group": "720d2b42",
+  "parlour_only": false
+ },
+ "3b72c2f0": {
+  "char": "jason",
+  "name": "Sailor Knot",
+  "style": "Outline",
+  "group": "bdaccaac",
+  "parlour_only": false
+ },
+ "3b903c98": {
+  "char": "lucia",
+  "name": "Winged Demon",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "3b95c06b": {
+  "char": "jason",
+  "name": "Bulldog",
+  "style": "Colored",
+  "group": "fd5a3923",
+  "parlour_only": false
+ },
+ "3b980bda": {
+  "char": "jason",
+  "name": "Decorative Pistols",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "3c18cb66": {
+  "char": "jason",
+  "name": "Winged Skull",
+  "style": "Outline",
+  "group": "787a3347",
+  "parlour_only": false
+ },
+ "3c8df840": {
+  "char": "jason",
+  "name": "Little Devil",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "3cb1306e": {
+  "char": "jason",
+  "name": "Gunner Girls Patchwork",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "3d0f4686": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "806f6b7e",
+  "parlour_only": false
+ },
+ "3e49cb9b": {
+  "char": "jason",
+  "name": "Swallow",
+  "style": "Shaded",
+  "group": "9d9c9403",
+  "parlour_only": false
+ },
+ "3e7d1109": {
+  "char": "lucia",
+  "name": "Not Everything That Glitters",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "3ec75579": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "b44b0c94",
+  "parlour_only": false
+ },
+ "3f335b1b": {
+  "char": "jason",
+  "name": "Flaming 8-Ball",
+  "style": "Outline",
+  "group": "1f968eaa",
+  "parlour_only": false
+ },
+ "3f365c26": {
+  "char": "lucia",
+  "name": "Spider",
+  "style": "Shaded",
+  "group": "3b19e290",
+  "parlour_only": false
+ },
+ "4024532f": {
+  "char": "lucia",
+  "name": "Barbed Wire",
+  "style": "Shaded",
+  "group": "f991a3d2",
+  "parlour_only": false
+ },
+ "40883edd": {
+  "char": "jason",
+  "name": "Death Not Today",
+  "style": null,
+  "group": "ac4c97cb",
+  "parlour_only": false
+ },
+ "4096ef86": {
+  "char": "lucia",
+  "name": "Angel Wings",
+  "style": "Colored",
+  "group": "e09db945",
+  "parlour_only": false
+ },
+ "40cb2e40": {
+  "char": "jason",
+  "name": "Four Suits",
+  "style": "Shaded",
+  "group": "3f5b2e4f",
+  "parlour_only": false
+ },
+ "41236719": {
+  "char": "lucia",
+  "name": "Flowering Blackout",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "4185261f": {
+  "char": "lucia",
+  "name": "Butterfly",
+  "style": "Colored",
+  "group": "9d2df35b",
+  "parlour_only": false
+ },
+ "418a3d5d": {
+  "char": "jason",
+  "name": "Skull Mandala",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "41cdf75c": {
+  "char": "jason",
+  "name": "Grassrivers Gator",
+  "style": null,
+  "group": "ac4c97cb",
+  "parlour_only": false
+ },
+ "421fea33": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "309656d7",
+  "parlour_only": false
+ },
+ "42a59ae2": {
+  "char": "jason",
+  "name": "Five-Flower Chain",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "42d1e071": {
+  "char": "lucia",
+  "name": "I'll Bleed After You",
+  "style": null,
+  "group": "7195ba91",
+  "parlour_only": true
+ },
+ "438b13dd": {
+  "char": "lucia",
+  "name": "Bunching Floral",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "438efe82": {
+  "char": "jason",
+  "name": "Irezumi Waves",
+  "style": "Shaded",
+  "group": "f4a21431",
+  "parlour_only": false
+ },
+ "440392ae": {
+  "char": "lucia",
+  "name": "Flaming Dice",
+  "style": "Outline",
+  "group": "41e14405",
+  "parlour_only": false
+ },
+ "4403b1d5": {
+  "char": "lucia",
+  "name": "Demoness",
+  "style": null,
+  "group": "b44b0c94",
+  "parlour_only": false
+ },
+ "443cd0c1": {
+  "char": "lucia",
+  "name": "Crane",
+  "style": "Colored",
+  "group": "5c387a12",
+  "parlour_only": false
+ },
+ "444bc268": {
+  "char": "jason",
+  "name": "Wreath",
+  "style": "Shaded",
+  "group": "9d154d21",
+  "parlour_only": false
+ },
+ "44ad5a70": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "38eb6191",
+  "parlour_only": false
+ },
+ "44fc2032": {
+  "char": "jason",
+  "name": "Scythe",
+  "style": "Shaded",
+  "group": "44d49ae9",
+  "parlour_only": false
+ },
+ "45557246": {
+  "char": "lucia",
+  "name": "Mythic Patchwork",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "4567fe18": {
+  "char": "jason",
+  "name": "Leonida Gator",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "45d359af": {
+  "char": "lucia",
+  "name": "Metamorphosis",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "468d2a45": {
+  "char": "jason",
+  "name": "Deathlock Patchwork",
+  "style": null,
+  "group": "7195ba91",
+  "parlour_only": true
+ },
+ "468ece47": {
+  "char": "jason",
+  "name": "Winged Tiger",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "46b9ddb4": {
+  "char": "jason",
+  "name": "Ratface Salute",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "46d9a389": {
+  "char": "lucia",
+  "name": "Crying Jester",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "471b5c4c": {
+  "char": "lucia",
+  "name": "Bendecida",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "47216470": {
+  "char": "lucia",
+  "name": "Butterfly Dagger",
+  "style": "Shaded",
+  "group": "c91c57e8",
+  "parlour_only": false
+ },
+ "47b76859": {
+  "char": "lucia",
+  "name": "Chained Beauty",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "47f299d2": {
+  "char": "jason",
+  "name": "Eagle & Snake",
+  "style": "Outline",
+  "group": "d476977b",
+  "parlour_only": false
+ },
+ "47f36638": {
+  "char": "lucia",
+  "name": "Ornate Symbol",
+  "style": "Shaded",
+  "group": "cfe66a32",
+  "parlour_only": false
+ },
+ "48631fe8": {
+  "char": "lucia",
+  "name": "Daddy",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "487e402d": {
+  "char": "lucia",
+  "name": "Bow",
+  "style": "Outline",
+  "group": "5025e08e",
+  "parlour_only": false
+ },
+ "48d1df6b": {
+  "char": "lucia",
+  "name": "Japanese Blooms",
+  "style": null,
+  "group": "e01bce9d",
+  "parlour_only": false
+ },
+ "4971d02c": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "5e7a9478",
+  "parlour_only": false
+ },
+ "499917f1": {
+  "char": "jason",
+  "name": "Siren",
+  "style": "Shaded",
+  "group": "21885c10",
+  "parlour_only": false
+ },
+ "49a42592": {
+  "char": "jason",
+  "name": "Cogwheel Mandala",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "4a020d97": {
+  "char": "lucia",
+  "name": "Sin Miedo",
+  "style": "Outline",
+  "group": "8c06568f",
+  "parlour_only": false
+ },
+ "4a2ec742": {
+  "char": "jason",
+  "name": "Tiger",
+  "style": "Outline",
+  "group": "11c6a55d",
+  "parlour_only": false
+ },
+ "4ae56c89": {
+  "char": "jason",
+  "name": "Pole Dance Macabre",
+  "style": null,
+  "group": "3300da0b",
+  "parlour_only": true
+ },
+ "4b104aac": {
+  "char": "jason",
+  "name": "Parrot",
+  "style": "Outline",
+  "group": "3bf3592d",
+  "parlour_only": false
+ },
+ "4bdca910": {
+  "char": "lucia",
+  "name": "Papacito Patchwork",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "4bfee705": {
+  "char": "jason",
+  "name": "Swallow",
+  "style": "Colored",
+  "group": "9d9c9403",
+  "parlour_only": false
+ },
+ "4c031fe1": {
+  "char": "lucia",
+  "name": "Skull Crescent Moon",
+  "style": null,
+  "group": "75bfc66b",
+  "parlour_only": true
+ },
+ "4c22f5f4": {
+  "char": "lucia",
+  "name": "Lotus Pillar",
+  "style": null,
+  "group": "75bfc66b",
+  "parlour_only": true
+ },
+ "4c5656c4": {
+  "char": "jason",
+  "name": "Vice Skull",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "4ce3bfe6": {
+  "char": "jason",
+  "name": "Nautical Journey",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "4d17a931": {
+  "char": "lucia",
+  "name": "Play It Koi",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "4d3a1317": {
+  "char": "jason",
+  "name": "Reaper's Best Friend",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "4da591ec": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "f4da0d43",
+  "parlour_only": false
+ },
+ "4e39964c": {
+  "char": "lucia",
+  "name": "Chrysanthemum",
+  "style": "Shaded",
+  "group": "d805b2e4",
+  "parlour_only": false
+ },
+ "4ea24b17": {
+  "char": "lucia",
+  "name": "Blooming Floral",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "4f94b655": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "b44b0c94",
+  "parlour_only": false
+ },
+ "50d1a0cb": {
+  "char": "lucia",
+  "name": "Butterfly Portrait",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "50f1a066": {
+  "char": "jason",
+  "name": "Winged Eyeball",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "51043721": {
+  "char": "lucia",
+  "name": "Leafy Rose",
+  "style": null,
+  "group": "75bfc66b",
+  "parlour_only": true
+ },
+ "515b6e97": {
+  "char": "jason",
+  "name": "Gorilla",
+  "style": "Colored",
+  "group": "090cf361",
+  "parlour_only": false
+ },
+ "516a5860": {
+  "char": "lucia",
+  "name": "Scorpion",
+  "style": "Outline",
+  "group": "6ee31f67",
+  "parlour_only": false
+ },
+ "517fffb4": {
+  "char": "jason",
+  "name": "Flaming 8-Ball",
+  "style": "Shaded",
+  "group": "1f968eaa",
+  "parlour_only": false
+ },
+ "51825b06": {
+  "char": "jason",
+  "name": "Sunburst Mandala",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "5255f792": {
+  "char": "lucia",
+  "name": "Barbed Wire",
+  "style": "Colored",
+  "group": "f991a3d2",
+  "parlour_only": false
+ },
+ "52e0c3a4": {
+  "char": "lucia",
+  "name": "Dragonfly",
+  "style": "Outline",
+  "group": "924b70ef",
+  "parlour_only": false
+ },
+ "53055ef5": {
+  "char": "jason",
+  "name": "Battle Royale",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "535f0bed": {
+  "char": "lucia",
+  "name": "Tribal Butterfly",
+  "style": "Colored",
+  "group": "bb803e3b",
+  "parlour_only": false
+ },
+ "539303b2": {
+  "char": "jason",
+  "name": "Flaming 8-Ball",
+  "style": "Colored",
+  "group": "1f968eaa",
+  "parlour_only": false
+ },
+ "555b89ff": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "75fa1763",
+  "parlour_only": false
+ },
+ "55f6c1fa": {
+  "char": "lucia",
+  "name": "Skeletal Cowboy",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "5632912e": {
+  "char": "jason",
+  "name": "Nautical Star",
+  "style": "Shaded",
+  "group": "a8049acc",
+  "parlour_only": false
+ },
+ "5645d187": {
+  "char": "lucia",
+  "name": "Martini",
+  "style": "Shaded",
+  "group": "30c1a774",
+  "parlour_only": false
+ },
+ "56583771": {
+  "char": "jason",
+  "name": "Play It Koi",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "566d7928": {
+  "char": "lucia",
+  "name": "Cherub",
+  "style": "Shaded",
+  "group": "49015b91",
+  "parlour_only": false
+ },
+ "573121bc": {
+  "char": "lucia",
+  "name": "Barbed Rose",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "575131f5": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "5e7a9478",
+  "parlour_only": false
+ },
+ "57581772": {
+  "char": "lucia",
+  "name": "Amphiptere",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "5a59f5d0": {
+  "char": "jason",
+  "name": "Strength and Courage",
+  "style": null,
+  "group": "3300da0b",
+  "parlour_only": true
+ },
+ "5a9f2a16": {
+  "char": "jason",
+  "name": "Wishing Web",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "5b2ab04d": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "5e7a9478",
+  "parlour_only": false
+ },
+ "5b2cbd63": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "806f6b7e",
+  "parlour_only": false
+ },
+ "5b396320": {
+  "char": "jason",
+  "name": "Four Suits",
+  "style": "Colored",
+  "group": "3f5b2e4f",
+  "parlour_only": false
+ },
+ "5c0ceafe": {
+  "char": "jason",
+  "name": "Tiger",
+  "style": "Shaded",
+  "group": "11c6a55d",
+  "parlour_only": false
+ },
+ "5c15b969": {
+  "char": "lucia",
+  "name": "Sprunk Head",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "5c7532c3": {
+  "char": "lucia",
+  "name": "Chrysanthemum",
+  "style": "Colored",
+  "group": "d805b2e4",
+  "parlour_only": false
+ },
+ "5c7ebe78": {
+  "char": "jason",
+  "name": "Cardinal Snake",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "5d2eadac": {
+  "char": "jason",
+  "name": "Petal Mandala",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "5d725405": {
+  "char": "jason",
+  "name": "Ship & Anchor",
+  "style": "Shaded",
+  "group": "873b4a15",
+  "parlour_only": false
+ },
+ "5d789e06": {
+  "char": "jason",
+  "name": "Man's Ruin",
+  "style": "Shaded",
+  "group": "12ece577",
+  "parlour_only": false
+ },
+ "5e207e49": {
+  "char": "lucia",
+  "name": "Vida Loca",
+  "style": null,
+  "group": "dbc181ad",
+  "parlour_only": true
+ },
+ "5e9126df": {
+  "char": "lucia",
+  "name": "Winter Butterfly",
+  "style": null,
+  "group": "75bfc66b",
+  "parlour_only": true
+ },
+ "5f0f2930": {
+  "char": "jason",
+  "name": "Fire",
+  "style": "Colored",
+  "group": "1bc7678d",
+  "parlour_only": false
+ },
+ "5f17bca2": {
+  "char": "jason",
+  "name": "Barbed Wire",
+  "style": "Shaded",
+  "group": "a3f5973e",
+  "parlour_only": false
+ },
+ "5f9a46c5": {
+  "char": "lucia",
+  "name": "Tom\u00e1s",
+  "style": null,
+  "group": "e9936108",
+  "parlour_only": false
+ },
+ "5fbf244f": {
+  "char": "lucia",
+  "name": "Spiked Heart",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "601d0426": {
+  "char": "lucia",
+  "name": "Dangerous Love Patchwork",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "6147da6f": {
+  "char": "lucia",
+  "name": "Lucky Bird",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "62712d77": {
+  "char": "lucia",
+  "name": "Sunburst Pattern",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "6273de8a": {
+  "char": "lucia",
+  "name": "Masked Portrait",
+  "style": null,
+  "group": "75bfc66b",
+  "parlour_only": true
+ },
+ "629ecf2a": {
+  "char": "jason",
+  "name": "Eagle & Snake",
+  "style": "Colored",
+  "group": "d476977b",
+  "parlour_only": false
+ },
+ "630f688d": {
+  "char": "jason",
+  "name": "Webbed Skull",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "635a4b4c": {
+  "char": "jason",
+  "name": "Snake",
+  "style": "Colored",
+  "group": "c6903d04",
+  "parlour_only": false
+ },
+ "638c9a59": {
+  "char": "jason",
+  "name": "Patriot Beer",
+  "style": "Shaded",
+  "group": "057ca153",
+  "parlour_only": false
+ },
+ "63b8fcfd": {
+  "char": "lucia",
+  "name": "Scorpion",
+  "style": "Shaded",
+  "group": "6ee31f67",
+  "parlour_only": false
+ },
+ "63c5f467": {
+  "char": "lucia",
+  "name": "Ancient Statue",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "63d05de5": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "5e7a9478",
+  "parlour_only": false
+ },
+ "63d9c43e": {
+  "char": "lucia",
+  "name": "Family Web",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "643d2700": {
+  "char": "lucia",
+  "name": "Lollipop",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "64db3894": {
+  "char": "lucia",
+  "name": "Wounded Snake",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "64e9ce3f": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "5e7a9478",
+  "parlour_only": false
+ },
+ "651074d4": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "5e7a9478",
+  "parlour_only": false
+ },
+ "66ba7ca5": {
+  "char": "lucia",
+  "name": "Bow",
+  "style": "Shaded",
+  "group": "5025e08e",
+  "parlour_only": false
+ },
+ "66c6c720": {
+  "char": "lucia",
+  "name": "Sin Miedo",
+  "style": "Colored",
+  "group": "8c06568f",
+  "parlour_only": false
+ },
+ "66cce573": {
+  "char": "jason",
+  "name": "Lucia",
+  "style": null,
+  "group": "309656d7",
+  "parlour_only": false
+ },
+ "67071aa5": {
+  "char": "jason",
+  "name": "Ratface & Wokester",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "67215a51": {
+  "char": "jason",
+  "name": "Dollar Sign",
+  "style": "Outline",
+  "group": "e7bc3be2",
+  "parlour_only": false
+ },
+ "677c9aaf": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "5e7a9478",
+  "parlour_only": false
+ },
+ "67a18b64": {
+  "char": "lucia",
+  "name": "A Call To Adventure",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "68c6d000": {
+  "char": "jason",
+  "name": "Barbed Wire",
+  "style": "Colored",
+  "group": "a3f5973e",
+  "parlour_only": false
+ },
+ "68e9182d": {
+  "char": "lucia",
+  "name": "Boxer",
+  "style": "Colored",
+  "group": "6e0e1a75",
+  "parlour_only": false
+ },
+ "68fbd901": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "806f6b7e",
+  "parlour_only": false
+ },
+ "6928e685": {
+  "char": "jason",
+  "name": "Death Before Dishonor",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "69a2f0d6": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "89aecc73",
+  "parlour_only": false
+ },
+ "6a260e5d": {
+  "char": "lucia",
+  "name": "Embellished Line",
+  "style": "Colored",
+  "group": "fd2d5b06",
+  "parlour_only": false
+ },
+ "6a2b793f": {
+  "char": "lucia",
+  "name": "Fight Like a Girl",
+  "style": null,
+  "group": "2c6f1547",
+  "parlour_only": false
+ },
+ "6ad448ae": {
+  "char": "jason",
+  "name": "Orca",
+  "style": null,
+  "group": "760415ef",
+  "parlour_only": false
+ },
+ "6ae0cfb9": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "5e7a9478",
+  "parlour_only": false
+ },
+ "6b442b6a": {
+  "char": "jason",
+  "name": "Voyager Patchwork",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "6c4b3bab": {
+  "char": "jason",
+  "name": "Man's Ruin",
+  "style": "Outline",
+  "group": "12ece577",
+  "parlour_only": false
+ },
+ "6d38d6eb": {
+  "char": "lucia",
+  "name": "Two Flowers",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "6d7538a3": {
+  "char": "lucia",
+  "name": "Spider",
+  "style": "Outline",
+  "group": "3b19e290",
+  "parlour_only": false
+ },
+ "6def4e28": {
+  "char": "jason",
+  "name": "Cowboy",
+  "style": null,
+  "group": "3300da0b",
+  "parlour_only": true
+ },
+ "6e086a46": {
+  "char": "lucia",
+  "name": "Celestial",
+  "style": "Colored",
+  "group": "fcd54961",
+  "parlour_only": false
+ },
+ "6e12f920": {
+  "char": "lucia",
+  "name": "Pride & Protection",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "6e2c5813": {
+  "char": "lucia",
+  "name": "Wanted",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "6e3313db": {
+  "char": "lucia",
+  "name": "Love Cuts Patchwork",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "6f408173": {
+  "char": "jason",
+  "name": "Ceremonial Mandala",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "6fe778ef": {
+  "char": "jason",
+  "name": "Ship & Anchor",
+  "style": "Outline",
+  "group": "873b4a15",
+  "parlour_only": false
+ },
+ "70120709": {
+  "char": "lucia",
+  "name": "Dolphin",
+  "style": "Colored",
+  "group": "80cfbff8",
+  "parlour_only": false
+ },
+ "7090a260": {
+  "char": "lucia",
+  "name": "Come Back",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "71cab6d5": {
+  "char": "jason",
+  "name": "Patriot Beer",
+  "style": "Outline",
+  "group": "057ca153",
+  "parlour_only": false
+ },
+ "71e06a98": {
+  "char": "lucia",
+  "name": "Female Soldier",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "71fdcf1b": {
+  "char": "lucia",
+  "name": "Hibiscus",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "72fa96f0": {
+  "char": "lucia",
+  "name": "Demon Biker",
+  "style": null,
+  "group": "02506b97",
+  "parlour_only": true
+ },
+ "739e29a9": {
+  "char": "lucia",
+  "name": "Ni Permiso, Ni Perd\u00f3n",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "73b05467": {
+  "char": "lucia",
+  "name": "Merman",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "73bf50cd": {
+  "char": "jason",
+  "name": "Panther",
+  "style": "Colored",
+  "group": "f3aa37d5",
+  "parlour_only": false
+ },
+ "74470ec5": {
+  "char": "lucia",
+  "name": "Sword",
+  "style": "Shaded",
+  "group": "245392b2",
+  "parlour_only": false
+ },
+ "745aa15b": {
+  "char": "lucia",
+  "name": "Ornate Line",
+  "style": "Outline",
+  "group": "2b070f03",
+  "parlour_only": false
+ },
+ "748b7f50": {
+  "char": "jason",
+  "name": "Scythe",
+  "style": "Outline",
+  "group": "44d49ae9",
+  "parlour_only": false
+ },
+ "74ecfd11": {
+  "char": "lucia",
+  "name": "Two-Faced Heart",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "7535b8e4": {
+  "char": "lucia",
+  "name": "Fast Life",
+  "style": "Outline",
+  "group": "a095012a",
+  "parlour_only": false
+ },
+ "756a3f01": {
+  "char": "lucia",
+  "name": "Celestial Flowers",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "75a2b66e": {
+  "char": "jason",
+  "name": "Five-Flower Bunch",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "75ad0958": {
+  "char": "lucia",
+  "name": "Don't Be Picky 'Thorns'",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "763e5d73": {
+  "char": "jason",
+  "name": "Reckless Crane",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "76561be0": {
+  "char": "lucia",
+  "name": "Bow",
+  "style": "Colored",
+  "group": "5025e08e",
+  "parlour_only": false
+ },
+ "76568a8f": {
+  "char": "lucia",
+  "name": "Dragonfly",
+  "style": "Colored",
+  "group": "924b70ef",
+  "parlour_only": false
+ },
+ "768488cf": {
+  "char": "jason",
+  "name": "Si Dubitas, Impetum Fac",
+  "style": null,
+  "group": "2178d97d",
+  "parlour_only": false
+ },
+ "76c3156a": {
+  "char": "jason",
+  "name": "Flaming Torch",
+  "style": "Colored",
+  "group": "faf18c3d",
+  "parlour_only": false
+ },
+ "76e451a0": {
+  "char": "jason",
+  "name": "Bunny Girl",
+  "style": null,
+  "group": "3300da0b",
+  "parlour_only": true
+ },
+ "77043472": {
+  "char": "jason",
+  "name": "Spider",
+  "style": "Colored",
+  "group": "5c7e774e",
+  "parlour_only": false
+ },
+ "7743f346": {
+  "char": "jason",
+  "name": "Siren",
+  "style": "Outline",
+  "group": "21885c10",
+  "parlour_only": false
+ },
+ "774d4c53": {
+  "char": "lucia",
+  "name": "Spider",
+  "style": "Colored",
+  "group": "3b19e290",
+  "parlour_only": false
+ },
+ "77841355": {
+  "char": "jason",
+  "name": "Occult Patchwork",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "77971a2f": {
+  "char": "jason",
+  "name": "Menp\u014d & Katanas",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "77d07d9a": {
+  "char": "jason",
+  "name": "Hungry Eye",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "77ec6679": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "f4da0d43",
+  "parlour_only": false
+ },
+ "7800e9da": {
+  "char": "lucia",
+  "name": "Chrysanthemum",
+  "style": "Outline",
+  "group": "d805b2e4",
+  "parlour_only": false
+ },
+ "7828990f": {
+  "char": "lucia",
+  "name": "Winged Leopard",
+  "style": null,
+  "group": "7195ba91",
+  "parlour_only": true
+ },
+ "78593818": {
+  "char": "jason",
+  "name": "Rose & Dagger",
+  "style": "Outline",
+  "group": "75f6e1a1",
+  "parlour_only": false
+ },
+ "78d27e7b": {
+  "char": "lucia",
+  "name": "Three-Eyed Dog Pinup",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "78d8abc2": {
+  "char": "lucia",
+  "name": "Embellished Line",
+  "style": "Shaded",
+  "group": "fd2d5b06",
+  "parlour_only": false
+ },
+ "791fe57e": {
+  "char": "lucia",
+  "name": "Kissing Bench",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "792e6562": {
+  "char": "lucia",
+  "name": "Orca",
+  "style": null,
+  "group": "760415ef",
+  "parlour_only": false
+ },
+ "7959dbfe": {
+  "char": "jason",
+  "name": "Panther",
+  "style": "Outline",
+  "group": "f3aa37d5",
+  "parlour_only": false
+ },
+ "7973293d": {
+  "char": "lucia",
+  "name": "Machete Flower",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "7a742763": {
+  "char": "jason",
+  "name": "Brothers",
+  "style": null,
+  "group": "2c6f1547",
+  "parlour_only": false
+ },
+ "7aa5cee6": {
+  "char": "jason",
+  "name": "Gorilla King",
+  "style": null,
+  "group": "02506b97",
+  "parlour_only": true
+ },
+ "7b2abcb0": {
+  "char": "lucia",
+  "name": "Boxer",
+  "style": "Shaded",
+  "group": "6e0e1a75",
+  "parlour_only": false
+ },
+ "7b31831f": {
+  "char": "jason",
+  "name": "Tomorrow's Troubles",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "7b5df603": {
+  "char": "lucia",
+  "name": "Don't Be Picky 'Pretty'",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "7bb27b5b": {
+  "char": "jason",
+  "name": "Anime Girl",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "7bb74b14": {
+  "char": "lucia",
+  "name": "Cherub & Masks",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "7c015d31": {
+  "char": "lucia",
+  "name": "Tribal Butterfly",
+  "style": "Outline",
+  "group": "bb803e3b",
+  "parlour_only": false
+ },
+ "7c124c61": {
+  "char": "jason",
+  "name": "Skull & Crossbones",
+  "style": "Colored",
+  "group": "b5cc5807",
+  "parlour_only": false
+ },
+ "7c24b4f3": {
+  "char": "lucia",
+  "name": "Liberty City",
+  "style": "Outline",
+  "group": "7da8d407",
+  "parlour_only": false
+ },
+ "7c3754ae": {
+  "char": "lucia",
+  "name": "Death To Innocence Patchwork",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "7c3bcebb": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "b44b0c94",
+  "parlour_only": false
+ },
+ "7c6853b2": {
+  "char": "jason",
+  "name": "Film Noir Beauty",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "7cb638d3": {
+  "char": "lucia",
+  "name": "Rebellious Biker",
+  "style": null,
+  "group": "7195ba91",
+  "parlour_only": true
+ },
+ "7cc9849d": {
+  "char": "lucia",
+  "name": "Embellished Design",
+  "style": "Outline",
+  "group": "ff21cfad",
+  "parlour_only": false
+ },
+ "7cce4201": {
+  "char": "jason",
+  "name": "Gentleman Skull",
+  "style": "Outline",
+  "group": "ff3c4b59",
+  "parlour_only": false
+ },
+ "7d20ee66": {
+  "char": "jason",
+  "name": "Ship's Warning",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "7d551142": {
+  "char": "lucia",
+  "name": "Eastern Dragon",
+  "style": "Outline",
+  "group": "b2d95435",
+  "parlour_only": false
+ },
+ "7d5eaa53": {
+  "char": "lucia",
+  "name": "Sakura Branch",
+  "style": "Colored",
+  "group": "ed538a4a",
+  "parlour_only": false
+ },
+ "7d85fb29": {
+  "char": "lucia",
+  "name": "Skeleton Hand",
+  "style": "Outline",
+  "group": "8a88d36a",
+  "parlour_only": false
+ },
+ "7e3a4969": {
+  "char": "jason",
+  "name": "Bubblegum Power",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "7e4e6756": {
+  "char": "jason",
+  "name": "Spider Web",
+  "style": "Shaded",
+  "group": "3159a2f0",
+  "parlour_only": false
+ },
+ "7e562568": {
+  "char": "jason",
+  "name": "Hold Fast",
+  "style": null,
+  "group": "2c6f1547",
+  "parlour_only": false
+ },
+ "7e57313a": {
+  "char": "jason",
+  "name": "Circles of Hell Demon Boss",
+  "style": null,
+  "group": "89aecc73",
+  "parlour_only": false
+ },
+ "7e6631cb": {
+  "char": "lucia",
+  "name": "Family",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "7ecf579f": {
+  "char": "lucia",
+  "name": "Trailing Reaper",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "7ef9c3a4": {
+  "char": "lucia",
+  "name": "Palm Tree",
+  "style": "Colored",
+  "group": "f0e5789f",
+  "parlour_only": false
+ },
+ "7f72b2a2": {
+  "char": "lucia",
+  "name": "Dicing with Death Patchwork",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "7f7d4848": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "5e7a9478",
+  "parlour_only": false
+ },
+ "7fbee292": {
+  "char": "jason",
+  "name": "Man's Ruin",
+  "style": "Colored",
+  "group": "12ece577",
+  "parlour_only": false
+ },
+ "803dea88": {
+  "char": "jason",
+  "name": "Wasted",
+  "style": null,
+  "group": "75bfc66b",
+  "parlour_only": true
+ },
+ "80c18d95": {
+  "char": "jason",
+  "name": "Dollar Sign",
+  "style": "Colored",
+  "group": "e7bc3be2",
+  "parlour_only": false
+ },
+ "80d2dc0e": {
+  "char": "lucia",
+  "name": "Dragon's Sacrifice",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "8191ad9e": {
+  "char": "lucia",
+  "name": "Seraph",
+  "style": null,
+  "group": "7195ba91",
+  "parlour_only": true
+ },
+ "8208f109": {
+  "char": "lucia",
+  "name": "Eye of the Beholder",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "82b54bd4": {
+  "char": "jason",
+  "name": "Spider",
+  "style": "Shaded",
+  "group": "5c7e774e",
+  "parlour_only": false
+ },
+ "83faae71": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "5e7a9478",
+  "parlour_only": false
+ },
+ "845c2242": {
+  "char": "lucia",
+  "name": "Dancing with Death",
+  "style": null,
+  "group": "02506b97",
+  "parlour_only": true
+ },
+ "8468e81d": {
+  "char": "jason",
+  "name": "Cuts Like a Knife",
+  "style": null,
+  "group": "e9936108",
+  "parlour_only": false
+ },
+ "84e32938": {
+  "char": "lucia",
+  "name": "Koi",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "84fbd745": {
+  "char": "jason",
+  "name": "Corruption Patchwork",
+  "style": null,
+  "group": "7195ba91",
+  "parlour_only": true
+ },
+ "8501b4cc": {
+  "char": "jason",
+  "name": "Military Knife Pinup",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "8531f3b2": {
+  "char": "jason",
+  "name": "Panther",
+  "style": "Shaded",
+  "group": "f3aa37d5",
+  "parlour_only": false
+ },
+ "858c48d5": {
+  "char": "jason",
+  "name": "Pool Reaper",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "85e73362": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "806f6b7e",
+  "parlour_only": false
+ },
+ "860afceb": {
+  "char": "jason",
+  "name": "Seahorse",
+  "style": "Outline",
+  "group": "480705c2",
+  "parlour_only": false
+ },
+ "8626443f": {
+  "char": "jason",
+  "name": "Pastoral Skull",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "862d8acd": {
+  "char": "jason",
+  "name": "Barbed Wire",
+  "style": "Outline",
+  "group": "a3f5973e",
+  "parlour_only": false
+ },
+ "86488775": {
+  "char": "lucia",
+  "name": "Stars",
+  "style": "Shaded",
+  "group": "07ad4aeb",
+  "parlour_only": false
+ },
+ "864f729f": {
+  "char": "jason",
+  "name": "The Commander",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "869c45de": {
+  "char": "lucia",
+  "name": "Ornate Line",
+  "style": "Shaded",
+  "group": "2b070f03",
+  "parlour_only": false
+ },
+ "86c2b547": {
+  "char": "jason",
+  "name": "Mermaid",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "871d1c92": {
+  "char": "lucia",
+  "name": "Poison Patchwork",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "8726645b": {
+  "char": "lucia",
+  "name": "Leaves",
+  "style": "Outline",
+  "group": "56e29ca6",
+  "parlour_only": false
+ },
+ "876b0142": {
+  "char": "lucia",
+  "name": "J Script",
+  "style": null,
+  "group": "75bfc66b",
+  "parlour_only": true
+ },
+ "886638b0": {
+  "char": "jason",
+  "name": "Flaming Torch",
+  "style": "Shaded",
+  "group": "faf18c3d",
+  "parlour_only": false
+ },
+ "887b2913": {
+  "char": "jason",
+  "name": "Unlucky in Love Patchwork",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "88824bb6": {
+  "char": "lucia",
+  "name": "Flying Tiger",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "888e462e": {
+  "char": "jason",
+  "name": "Tribal Scythe",
+  "style": null,
+  "group": "75bfc66b",
+  "parlour_only": true
+ },
+ "8919512d": {
+  "char": "jason",
+  "name": "Flail",
+  "style": "Outline",
+  "group": "0ce488dd",
+  "parlour_only": false
+ },
+ "894ec6f9": {
+  "char": "lucia",
+  "name": "Left Fire Swallow",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "89963f0c": {
+  "char": "lucia",
+  "name": "Drama Masks & Dice",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "89afc761": {
+  "char": "jason",
+  "name": "Eastern Dragon",
+  "style": "Shaded",
+  "group": "9bba25ff",
+  "parlour_only": false
+ },
+ "8a9290c3": {
+  "char": "jason",
+  "name": "Reaper & Raven",
+  "style": "Colored",
+  "group": "8beb8662",
+  "parlour_only": false
+ },
+ "8ac4dcef": {
+  "char": "jason",
+  "name": "Rose & Dagger",
+  "style": "Shaded",
+  "group": "75f6e1a1",
+  "parlour_only": false
+ },
+ "8b1e5c97": {
+  "char": "lucia",
+  "name": "Boxer",
+  "style": "Outline",
+  "group": "6e0e1a75",
+  "parlour_only": false
+ },
+ "8b696d16": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "b44b0c94",
+  "parlour_only": false
+ },
+ "8b7fc647": {
+  "char": "jason",
+  "name": "Till Death Do Us Part",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "8baa1011": {
+  "char": "jason",
+  "name": "Paradise",
+  "style": "Shaded",
+  "group": "e1fe947e",
+  "parlour_only": false
+ },
+ "8bef110e": {
+  "char": "jason",
+  "name": "Dagger",
+  "style": "Outline",
+  "group": "8bf0b236",
+  "parlour_only": false
+ },
+ "8c19cf91": {
+  "char": "lucia",
+  "name": "Afortunada",
+  "style": null,
+  "group": "ac4c97cb",
+  "parlour_only": false
+ },
+ "8c5c952b": {
+  "char": "lucia",
+  "name": "Drama Masks",
+  "style": "Outline",
+  "group": "e4b712fe",
+  "parlour_only": false
+ },
+ "8c74f558": {
+  "char": "lucia",
+  "name": "Bejeweled Mace",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "8cd09e38": {
+  "char": "jason",
+  "name": "Snake",
+  "style": "Outline",
+  "group": "c6903d04",
+  "parlour_only": false
+ },
+ "8cfed095": {
+  "char": "jason",
+  "name": "Endless Anarchy",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "8d2634f2": {
+  "char": "lucia",
+  "name": "Boxer & Rose",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "8da6a7f3": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "5e7a9478",
+  "parlour_only": false
+ },
+ "8ed2ddd0": {
+  "char": "jason",
+  "name": "Within Us",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "8ee7147f": {
+  "char": "lucia",
+  "name": "Live Fast Patchwork",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "8f06dab7": {
+  "char": "lucia",
+  "name": "Liberty City",
+  "style": "Shaded",
+  "group": "7da8d407",
+  "parlour_only": false
+ },
+ "8fd09fbe": {
+  "char": "lucia",
+  "name": "Skeleton Hand",
+  "style": "Shaded",
+  "group": "8a88d36a",
+  "parlour_only": false
+ },
+ "90075cfa": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "806f6b7e",
+  "parlour_only": false
+ },
+ "905dcb44": {
+  "char": "lucia",
+  "name": "Death's Embrace",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "90ab2c00": {
+  "char": "lucia",
+  "name": "Flaming Dice",
+  "style": "Shaded",
+  "group": "41e14405",
+  "parlour_only": false
+ },
+ "90b10c00": {
+  "char": "jason",
+  "name": "Cloudy Eye",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "90b4a3bf": {
+  "char": "lucia",
+  "name": "Female Warriors",
+  "style": null,
+  "group": "dbc181ad",
+  "parlour_only": true
+ },
+ "90bf6de5": {
+  "char": "jason",
+  "name": "Skull Spider",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "90d5675b": {
+  "char": "lucia",
+  "name": "Palm Tree",
+  "style": "Shaded",
+  "group": "f0e5789f",
+  "parlour_only": false
+ },
+ "90fb728b": {
+  "char": "jason",
+  "name": "The Razor's Edge",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "914a067e": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "89aecc73",
+  "parlour_only": false
+ },
+ "91600f0f": {
+  "char": "lucia",
+  "name": "Blooming Rifle",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "916cc9be": {
+  "char": "lucia",
+  "name": "Dolphin",
+  "style": "Outline",
+  "group": "80cfbff8",
+  "parlour_only": false
+ },
+ "92534a3c": {
+  "char": "lucia",
+  "name": "Snake",
+  "style": "Shaded",
+  "group": "5945d807",
+  "parlour_only": false
+ },
+ "932a3cec": {
+  "char": "lucia",
+  "name": "Eastern Dragon",
+  "style": "Shaded",
+  "group": "b2d95435",
+  "parlour_only": false
+ },
+ "933eb7b1": {
+  "char": "jason",
+  "name": "Wolf",
+  "style": "Colored",
+  "group": "3357ffaf",
+  "parlour_only": false
+ },
+ "9379c715": {
+  "char": "jason",
+  "name": "Rearing Cobra",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "93c4985e": {
+  "char": "jason",
+  "name": "Seahorse",
+  "style": "Shaded",
+  "group": "480705c2",
+  "parlour_only": false
+ },
+ "940c1071": {
+  "char": "jason",
+  "name": "Island Vices",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "941db31f": {
+  "char": "lucia",
+  "name": "Hand of Fate",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "944852e3": {
+  "char": "jason",
+  "name": "Birds of a Feather Patchwork",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "94586107": {
+  "char": "jason",
+  "name": "Skulls & Web",
+  "style": null,
+  "group": "75bfc66b",
+  "parlour_only": true
+ },
+ "94b1d0f7": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "806f6b7e",
+  "parlour_only": false
+ },
+ "9511b635": {
+  "char": "jason",
+  "name": "Dollar Sign",
+  "style": "Shaded",
+  "group": "e7bc3be2",
+  "parlour_only": false
+ },
+ "957580f5": {
+  "char": "lucia",
+  "name": "Leaves",
+  "style": "Colored",
+  "group": "56e29ca6",
+  "parlour_only": false
+ },
+ "95ba96a9": {
+  "char": "lucia",
+  "name": "Bed of Roses",
+  "style": null,
+  "group": "d7a19468",
+  "parlour_only": true
+ },
+ "95caf4d4": {
+  "char": "jason",
+  "name": "Bulldog",
+  "style": "Shaded",
+  "group": "fd5a3923",
+  "parlour_only": false
+ },
+ "95d3204a": {
+  "char": "lucia",
+  "name": "Musical Mori",
+  "style": null,
+  "group": "7195ba91",
+  "parlour_only": true
+ },
+ "95e2f56a": {
+  "char": "lucia",
+  "name": "Gilded Mandala",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "95fdd20a": {
+  "char": "lucia",
+  "name": "Trust Me",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "964e87c0": {
+  "char": "jason",
+  "name": "Alligator",
+  "style": "Colored",
+  "group": "3d2a6968",
+  "parlour_only": false
+ },
+ "9744fa41": {
+  "char": "lucia",
+  "name": "Love Me Nots",
+  "style": null,
+  "group": "7195ba91",
+  "parlour_only": true
+ },
+ "97aff64e": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "f4da0d43",
+  "parlour_only": false
+ },
+ "97baf5df": {
+  "char": "jason",
+  "name": "Spider",
+  "style": "Outline",
+  "group": "5c7e774e",
+  "parlour_only": false
+ },
+ "97fb82bd": {
+  "char": "jason",
+  "name": "Let It Ride",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "980baafb": {
+  "char": "lucia",
+  "name": "Stars",
+  "style": "Colored",
+  "group": "07ad4aeb",
+  "parlour_only": false
+ },
+ "984d8fe6": {
+  "char": "lucia",
+  "name": "Imperfect Match",
+  "style": null,
+  "group": "2c6f1547",
+  "parlour_only": false
+ },
+ "986ac71d": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "5e7a9478",
+  "parlour_only": false
+ },
+ "98ac8891": {
+  "char": "jason",
+  "name": "Vice",
+  "style": "Colored",
+  "group": "f628399b",
+  "parlour_only": false
+ },
+ "98ca1281": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "5e7a9478",
+  "parlour_only": false
+ },
+ "9910906e": {
+  "char": "jason",
+  "name": "Go To Hell Patchwork",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "9a27e503": {
+  "char": "jason",
+  "name": "Loaded Dice",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "9a709b8d": {
+  "char": "jason",
+  "name": "Quartet Mandala",
+  "style": null,
+  "group": "7195ba91",
+  "parlour_only": true
+ },
+ "9b18de15": {
+  "char": "jason",
+  "name": "Flaming Torch",
+  "style": "Outline",
+  "group": "faf18c3d",
+  "parlour_only": false
+ },
+ "9b415f3e": {
+  "char": "lucia",
+  "name": "Hold Steady",
+  "style": null,
+  "group": "e9936108",
+  "parlour_only": false
+ },
+ "9b42fc5f": {
+  "char": "lucia",
+  "name": "Budding Mandala",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "9bb799ea": {
+  "char": "jason",
+  "name": "Hannya Mask",
+  "style": "Outline",
+  "group": "779b2d87",
+  "parlour_only": false
+ },
+ "9be5ebcd": {
+  "char": "jason",
+  "name": "Eastern Dragon",
+  "style": "Colored",
+  "group": "9bba25ff",
+  "parlour_only": false
+ },
+ "9c22c26c": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "5e7a9478",
+  "parlour_only": false
+ },
+ "9c22f740": {
+  "char": "jason",
+  "name": "Flail",
+  "style": "Shaded",
+  "group": "0ce488dd",
+  "parlour_only": false
+ },
+ "9c3008dc": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "806f6b7e",
+  "parlour_only": false
+ },
+ "9c36603a": {
+  "char": "jason",
+  "name": "Flaming Tiger",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "9de7b48c": {
+  "char": "jason",
+  "name": "Paradise",
+  "style": "Outline",
+  "group": "e1fe947e",
+  "parlour_only": false
+ },
+ "9e99b663": {
+  "char": "jason",
+  "name": "Dagger",
+  "style": "Shaded",
+  "group": "8bf0b236",
+  "parlour_only": false
+ },
+ "9eb4ba41": {
+  "char": "jason",
+  "name": "Macabre Portrait",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "9ee734db": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "a56efbfa",
+  "parlour_only": false
+ },
+ "9f099a9c": {
+  "char": "jason",
+  "name": "Diamond",
+  "style": "Outline",
+  "group": "85650899",
+  "parlour_only": false
+ },
+ "9f14879f": {
+  "char": "lucia",
+  "name": "Charm Chain",
+  "style": null,
+  "group": "7195ba91",
+  "parlour_only": true
+ },
+ "9f890bf4": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "89aecc73",
+  "parlour_only": false
+ },
+ "9ffa34c3": {
+  "char": "jason",
+  "name": "Cherry Skulls",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "a0af7e08": {
+  "char": "lucia",
+  "name": "Liberty City",
+  "style": "Colored",
+  "group": "7da8d407",
+  "parlour_only": false
+ },
+ "a0f0d879": {
+  "char": "lucia",
+  "name": "Eastern Dragon",
+  "style": "Colored",
+  "group": "b2d95435",
+  "parlour_only": false
+ },
+ "a26fb44d": {
+  "char": "jason",
+  "name": "Combat Knife",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "a28fbbb7": {
+  "char": "lucia",
+  "name": "Sparkles",
+  "style": "Colored",
+  "group": "888f2503",
+  "parlour_only": false
+ },
+ "a2a76c33": {
+  "char": "lucia",
+  "name": "Dolphin",
+  "style": "Shaded",
+  "group": "80cfbff8",
+  "parlour_only": false
+ },
+ "a31bdf47": {
+  "char": "jason",
+  "name": "Circling Mandala",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "a38ee84f": {
+  "char": "jason",
+  "name": "Light 'Em Up",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "a3bf1460": {
+  "char": "lucia",
+  "name": "Ornamental",
+  "style": "Shaded",
+  "group": "7908c0dc",
+  "parlour_only": false
+ },
+ "a3f2cca3": {
+  "char": "jason",
+  "name": "Siren",
+  "style": "Colored",
+  "group": "21885c10",
+  "parlour_only": false
+ },
+ "a4541110": {
+  "char": "jason",
+  "name": "Gentleman Skull",
+  "style": "Shaded",
+  "group": "ff3c4b59",
+  "parlour_only": false
+ },
+ "a490da55": {
+  "char": "jason",
+  "name": "Wolf",
+  "style": "Shaded",
+  "group": "3357ffaf",
+  "parlour_only": false
+ },
+ "a49ecd22": {
+  "char": "lucia",
+  "name": "Mother's Nature",
+  "style": null,
+  "group": "2178d97d",
+  "parlour_only": false
+ },
+ "a4ab9d36": {
+  "char": "jason",
+  "name": "Hammerhead Shark",
+  "style": "Colored",
+  "group": "6a0fea78",
+  "parlour_only": false
+ },
+ "a4fdef91": {
+  "char": "lucia",
+  "name": "Snake",
+  "style": "Outline",
+  "group": "5945d807",
+  "parlour_only": false
+ },
+ "a516645a": {
+  "char": "lucia",
+  "name": "Together Forever",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "a542e5e3": {
+  "char": "jason",
+  "name": "Si Vis Pacem, Para Bellum",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "a57bcf66": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "5e7a9478",
+  "parlour_only": false
+ },
+ "a5acb241": {
+  "char": "lucia",
+  "name": "Martha & Lyle",
+  "style": null,
+  "group": "760415ef",
+  "parlour_only": false
+ },
+ "a66a80e2": {
+  "char": "jason",
+  "name": "Eastern Dragon",
+  "style": "Outline",
+  "group": "9bba25ff",
+  "parlour_only": false
+ },
+ "a6a32fa2": {
+  "char": "jason",
+  "name": "Deathly Duo",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "a6b8af97": {
+  "char": "jason",
+  "name": "Gambler Patchwork",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "a7470e81": {
+  "char": "jason",
+  "name": "Tiger Eating Snake",
+  "style": null,
+  "group": "02506b97",
+  "parlour_only": true
+ },
+ "a7a72c36": {
+  "char": "lucia",
+  "name": "Baby Tom\u00e1s",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "a7bdc613": {
+  "char": "lucia",
+  "name": "Sparkles",
+  "style": "Shaded",
+  "group": "888f2503",
+  "parlour_only": false
+ },
+ "a82b6e38": {
+  "char": "lucia",
+  "name": "Dragonfly",
+  "style": "Shaded",
+  "group": "924b70ef",
+  "parlour_only": false
+ },
+ "a8397fad": {
+  "char": "lucia",
+  "name": "Chrome Devil Heart",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "a868059d": {
+  "char": "lucia",
+  "name": "Snow Leopard",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "a88efffb": {
+  "char": "lucia",
+  "name": "Floral Mandala",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "a8ab46f2": {
+  "char": "lucia",
+  "name": "Dual Morality",
+  "style": null,
+  "group": "dbc181ad",
+  "parlour_only": true
+ },
+ "aa25dc02": {
+  "char": "jason",
+  "name": "Flaming Panther",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "ab3501b2": {
+  "char": "jason",
+  "name": "Reaper Head",
+  "style": "Outline",
+  "group": "b4d29989",
+  "parlour_only": false
+ },
+ "ab43d35a": {
+  "char": "jason",
+  "name": "Skull Stars",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "ab53b5d7": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "806f6b7e",
+  "parlour_only": false
+ },
+ "ab9ef338": {
+  "char": "lucia",
+  "name": "Two Cranes",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "abaab0c7": {
+  "char": "lucia",
+  "name": "Fairy Pinup",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "abbb2458": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "89aecc73",
+  "parlour_only": false
+ },
+ "abf688fb": {
+  "char": "lucia",
+  "name": "J",
+  "style": null,
+  "group": "e9936108",
+  "parlour_only": false
+ },
+ "ac0e3a97": {
+  "char": "jason",
+  "name": "Hannya Mask",
+  "style": "Shaded",
+  "group": "779b2d87",
+  "parlour_only": false
+ },
+ "ac42753e": {
+  "char": "lucia",
+  "name": "Shackled Rose",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "aca8d05e": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "a56efbfa",
+  "parlour_only": false
+ },
+ "acb2c476": {
+  "char": "jason",
+  "name": "Fire",
+  "style": "Shaded",
+  "group": "1bc7678d",
+  "parlour_only": false
+ },
+ "ad25f996": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "5e7a9478",
+  "parlour_only": false
+ },
+ "ada8e5b6": {
+  "char": "jason",
+  "name": "Danse Macabre",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "addbd1ab": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "b44b0c94",
+  "parlour_only": false
+ },
+ "ae661bc6": {
+  "char": "jason",
+  "name": "Flail",
+  "style": "Colored",
+  "group": "0ce488dd",
+  "parlour_only": false
+ },
+ "af0fc2f3": {
+  "char": "jason",
+  "name": "Nails",
+  "style": "Outline",
+  "group": "728f2ddb",
+  "parlour_only": false
+ },
+ "af20c631": {
+  "char": "lucia",
+  "name": "Horned Dragon",
+  "style": null,
+  "group": "7195ba91",
+  "parlour_only": true
+ },
+ "b03cd2dd": {
+  "char": "lucia",
+  "name": "Hidden Sorrow",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "b096b24c": {
+  "char": "lucia",
+  "name": "Crying Eyes",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "b0cebcc0": {
+  "char": "jason",
+  "name": "Alligator",
+  "style": "Shaded",
+  "group": "3d2a6968",
+  "parlour_only": false
+ },
+ "b0d11d55": {
+  "char": "jason",
+  "name": "Female Reaper",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "b107985e": {
+  "char": "lucia",
+  "name": "Cheek to Cheek",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "b15da55d": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "961de2ba",
+  "parlour_only": false
+ },
+ "b18cfc9a": {
+  "char": "jason",
+  "name": "Abstract Line",
+  "style": null,
+  "group": "75bfc66b",
+  "parlour_only": true
+ },
+ "b1d1228d": {
+  "char": "jason",
+  "name": "Reaper's Finger",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "b201a774": {
+  "char": "lucia",
+  "name": "Leafy Flower",
+  "style": null,
+  "group": "7195ba91",
+  "parlour_only": true
+ },
+ "b208ef1b": {
+  "char": "lucia",
+  "name": "Embellished Design",
+  "style": "Shaded",
+  "group": "ff21cfad",
+  "parlour_only": false
+ },
+ "b247ea02": {
+  "char": "lucia",
+  "name": "Virtue & Vice",
+  "style": null,
+  "group": "dbc181ad",
+  "parlour_only": true
+ },
+ "b28e41a5": {
+  "char": "jason",
+  "name": "Diamond",
+  "style": "Colored",
+  "group": "85650899",
+  "parlour_only": false
+ },
+ "b316b30f": {
+  "char": "lucia",
+  "name": "Ornamental",
+  "style": "Colored",
+  "group": "7908c0dc",
+  "parlour_only": false
+ },
+ "b371015e": {
+  "char": "lucia",
+  "name": "Blossoming Portrait",
+  "style": null,
+  "group": "3300da0b",
+  "parlour_only": true
+ },
+ "b43b1d65": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "5e7a9478",
+  "parlour_only": false
+ },
+ "b459d2f3": {
+  "char": "lucia",
+  "name": "Sad Jester",
+  "style": "Outline",
+  "group": "f669b663",
+  "parlour_only": false
+ },
+ "b52f4773": {
+  "char": "lucia",
+  "name": "Garden of Eden",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "b56ae761": {
+  "char": "lucia",
+  "name": "Say Sorry, Be Nice",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "b56b616e": {
+  "char": "lucia",
+  "name": "Sparkles",
+  "style": "Outline",
+  "group": "888f2503",
+  "parlour_only": false
+ },
+ "b5b742a6": {
+  "char": "jason",
+  "name": "Vice",
+  "style": "Outline",
+  "group": "f628399b",
+  "parlour_only": false
+ },
+ "b618dbd1": {
+  "char": "jason",
+  "name": "Wild Ride Patchwork",
+  "style": null,
+  "group": "7195ba91",
+  "parlour_only": true
+ },
+ "b6cd7ece": {
+  "char": "jason",
+  "name": "Wolf",
+  "style": "Outline",
+  "group": "3357ffaf",
+  "parlour_only": false
+ },
+ "b7001402": {
+  "char": "lucia",
+  "name": "Vice Butterfly",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "b7134f13": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "5e7a9478",
+  "parlour_only": false
+ },
+ "b73c7141": {
+  "char": "jason",
+  "name": "Death's Maiden",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "b7795155": {
+  "char": "jason",
+  "name": "Hannya Mask",
+  "style": "Colored",
+  "group": "779b2d87",
+  "parlour_only": false
+ },
+ "b796b8cc": {
+  "char": "lucia",
+  "name": "Lotus",
+  "style": "Colored",
+  "group": "c3fb9ed2",
+  "parlour_only": false
+ },
+ "b906f9f2": {
+  "char": "lucia",
+  "name": "Seafarer Patchwork",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "b9105150": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "806f6b7e",
+  "parlour_only": false
+ },
+ "b9b7b35b": {
+  "char": "jason",
+  "name": "Geisha",
+  "style": null,
+  "group": "02506b97",
+  "parlour_only": true
+ },
+ "b9c3fd77": {
+  "char": "jason",
+  "name": "Eagle & Snake",
+  "style": "Shaded",
+  "group": "d476977b",
+  "parlour_only": false
+ },
+ "b9d49cb9": {
+  "char": "lucia",
+  "name": "Feather",
+  "style": "Shaded",
+  "group": "5a2248c5",
+  "parlour_only": false
+ },
+ "ba4562e9": {
+  "char": "lucia",
+  "name": "Butterfly Lady",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "ba599bd4": {
+  "char": "jason",
+  "name": "Death's Gamble",
+  "style": null,
+  "group": "7195ba91",
+  "parlour_only": true
+ },
+ "ba972a76": {
+  "char": "lucia",
+  "name": "Flames",
+  "style": "Shaded",
+  "group": "de702a43",
+  "parlour_only": false
+ },
+ "babe3dba": {
+  "char": "lucia",
+  "name": "Crane",
+  "style": "Outline",
+  "group": "5c387a12",
+  "parlour_only": false
+ },
+ "bb83f027": {
+  "char": "lucia",
+  "name": "Flower Dragon",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "bbf59fd3": {
+  "char": "lucia",
+  "name": "And The Next",
+  "style": null,
+  "group": "e9936108",
+  "parlour_only": false
+ },
+ "bc077d0c": {
+  "char": "jason",
+  "name": "Vampiric Skull",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "bc7563fb": {
+  "char": "jason",
+  "name": "Fire",
+  "style": "Outline",
+  "group": "1bc7678d",
+  "parlour_only": false
+ },
+ "bd7b1352": {
+  "char": "lucia",
+  "name": "Geometric Mandala",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "bda7cd33": {
+  "char": "lucia",
+  "name": "Love At First Bite",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "bedcd90f": {
+  "char": "jason",
+  "name": "The Hand of Luck",
+  "style": null,
+  "group": "c6482165",
+  "parlour_only": false
+ },
+ "bee973c6": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "b44b0c94",
+  "parlour_only": false
+ },
+ "bf2b17c7": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "b44b0c94",
+  "parlour_only": false
+ },
+ "bf476e82": {
+  "char": "jason",
+  "name": "Rose",
+  "style": "Colored",
+  "group": "d4e1ca09",
+  "parlour_only": false
+ },
+ "bfa01cb4": {
+  "char": "lucia",
+  "name": "Rose Garden",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "c00b0b62": {
+  "char": "jason",
+  "name": "Hey, Man",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "c08754ed": {
+  "char": "jason",
+  "name": "Hammerhead Shark",
+  "style": "Outline",
+  "group": "6a0fea78",
+  "parlour_only": false
+ },
+ "c0e7ad57": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "5e7a9478",
+  "parlour_only": false
+ },
+ "c117b038": {
+  "char": "jason",
+  "name": "Bitch Goddess",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "c1393f5d": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "806f6b7e",
+  "parlour_only": false
+ },
+ "c167de84": {
+  "char": "jason",
+  "name": "Candled Skull",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "c1b71f78": {
+  "char": "lucia",
+  "name": "Cosmic Floral",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "c2580147": {
+  "char": "lucia",
+  "name": "La Elegancia",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "c2c3ba76": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "5e7a9478",
+  "parlour_only": false
+ },
+ "c30edd03": {
+  "char": "lucia",
+  "name": "Circles of Hell Demon Boss",
+  "style": null,
+  "group": "89aecc73",
+  "parlour_only": false
+ },
+ "c3226a49": {
+  "char": "jason",
+  "name": "Cherub Soldier",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "c324feba": {
+  "char": "jason",
+  "name": "Happy Daze",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "c34a93fd": {
+  "char": "jason",
+  "name": "Eagle",
+  "style": "Shaded",
+  "group": "dd80b183",
+  "parlour_only": false
+ },
+ "c4400756": {
+  "char": "jason",
+  "name": "Rustic Patchwork",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "c4fc08bf": {
+  "char": "jason",
+  "name": "Tommy",
+  "style": null,
+  "group": "2c6f1547",
+  "parlour_only": false
+ },
+ "c59e596a": {
+  "char": "jason",
+  "name": "Cherry Blossoms & Clouds",
+  "style": "Colored",
+  "group": "315c2f9c",
+  "parlour_only": false
+ },
+ "c62659dd": {
+  "char": "jason",
+  "name": "Winged Skeletons",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "c6c596f5": {
+  "char": "jason",
+  "name": "No Risk, No Reward",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "c6cb47b6": {
+  "char": "lucia",
+  "name": "Embellished Line",
+  "style": "Outline",
+  "group": "fd2d5b06",
+  "parlour_only": false
+ },
+ "c84d8134": {
+  "char": "lucia",
+  "name": "Skull with Boned Wings",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "c8639692": {
+  "char": "lucia",
+  "name": "Peacock",
+  "style": "Colored",
+  "group": "d7aedf2d",
+  "parlour_only": false
+ },
+ "c8d1e2aa": {
+  "char": "lucia",
+  "name": "Right Fire Swallow",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "c8d4e969": {
+  "char": "jason",
+  "name": "Hooked Fish",
+  "style": "Outline",
+  "group": "33132071",
+  "parlour_only": false
+ },
+ "c8dc5a8b": {
+  "char": "jason",
+  "name": "Draconic Three-Eyed Dog",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "c8f2381a": {
+  "char": "lucia",
+  "name": "Sword",
+  "style": "Outline",
+  "group": "245392b2",
+  "parlour_only": false
+ },
+ "c96e3df0": {
+  "char": "jason",
+  "name": "Demon Knight",
+  "style": null,
+  "group": "806f6b7e",
+  "parlour_only": false
+ },
+ "c993d742": {
+  "char": "jason",
+  "name": "Feline Warriors",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "ca82b5a5": {
+  "char": "jason",
+  "name": "Dollar Rose",
+  "style": null,
+  "group": "7195ba91",
+  "parlour_only": true
+ },
+ "cbb7f24f": {
+  "char": "jason",
+  "name": "Double Dollars",
+  "style": null,
+  "group": "75bfc66b",
+  "parlour_only": true
+ },
+ "cc1648a1": {
+  "char": "lucia",
+  "name": "Winged Devil",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "cc7416b3": {
+  "char": "jason",
+  "name": "Beast",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "cc7dbd8c": {
+  "char": "jason",
+  "name": "Tough To Love",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "cdf66351": {
+  "char": "jason",
+  "name": "Rose & Dagger",
+  "style": "Colored",
+  "group": "75f6e1a1",
+  "parlour_only": false
+ },
+ "ce36d9c4": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "5e7a9478",
+  "parlour_only": false
+ },
+ "cf1cbbcf": {
+  "char": "lucia",
+  "name": "Vice City Narcos Couple",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "cf36961f": {
+  "char": "jason",
+  "name": "Layered Mandala",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "cf4cfa33": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "75fa1763",
+  "parlour_only": false
+ },
+ "cf57939e": {
+  "char": "lucia",
+  "name": "Twin Tigers",
+  "style": "Outline",
+  "group": "720d2b42",
+  "parlour_only": false
+ },
+ "cfaac22b": {
+  "char": "jason",
+  "name": "Star Mandala",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "d1e8e599": {
+  "char": "jason",
+  "name": "Global Reaper",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "d1fc1793": {
+  "char": "lucia",
+  "name": "Flower",
+  "style": "Shaded",
+  "group": "489b25b7",
+  "parlour_only": false
+ },
+ "d34fa314": {
+  "char": "lucia",
+  "name": "Drama Masks",
+  "style": "Shaded",
+  "group": "e4b712fe",
+  "parlour_only": false
+ },
+ "d3800bd3": {
+  "char": "jason",
+  "name": "Nails",
+  "style": "Shaded",
+  "group": "728f2ddb",
+  "parlour_only": false
+ },
+ "d3bbad42": {
+  "char": "lucia",
+  "name": "Peacock",
+  "style": "Shaded",
+  "group": "d7aedf2d",
+  "parlour_only": false
+ },
+ "d3e475f6": {
+  "char": "jason",
+  "name": "Cherry Blossoms & Clouds",
+  "style": "Shaded",
+  "group": "315c2f9c",
+  "parlour_only": false
+ },
+ "d443bae2": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "75fa1763",
+  "parlour_only": false
+ },
+ "d4444e29": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "806f6b7e",
+  "parlour_only": false
+ },
+ "d4507fd8": {
+  "char": "jason",
+  "name": "Vice",
+  "style": "Shaded",
+  "group": "f628399b",
+  "parlour_only": false
+ },
+ "d4d80399": {
+  "char": "lucia",
+  "name": "Rose",
+  "style": "Outline",
+  "group": "e86d1601",
+  "parlour_only": false
+ },
+ "d52e8e5e": {
+  "char": "lucia",
+  "name": "Mirrored Divine",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "d53ea8f9": {
+  "char": "lucia",
+  "name": "Born To This",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "d558e750": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "5e7a9478",
+  "parlour_only": false
+ },
+ "d5bda4aa": {
+  "char": "jason",
+  "name": "Dagger",
+  "style": "Colored",
+  "group": "8bf0b236",
+  "parlour_only": false
+ },
+ "d5d5ef33": {
+  "char": "lucia",
+  "name": "Relentless",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "d5e901f5": {
+  "char": "lucia",
+  "name": "Butterfly Dagger",
+  "style": "Outline",
+  "group": "c91c57e8",
+  "parlour_only": false
+ },
+ "d60e4b04": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "38eb6191",
+  "parlour_only": false
+ },
+ "d6291c7b": {
+  "char": "jason",
+  "name": "Good Girls & Bad Girls",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "d6997a14": {
+  "char": "lucia",
+  "name": "Ornamental",
+  "style": "Outline",
+  "group": "7908c0dc",
+  "parlour_only": false
+ },
+ "d74b5511": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "5e7a9478",
+  "parlour_only": false
+ },
+ "d7d5e850": {
+  "char": "lucia",
+  "name": "Ornate Line",
+  "style": "Colored",
+  "group": "2b070f03",
+  "parlour_only": false
+ },
+ "d874be51": {
+  "char": "jason",
+  "name": "Eagle",
+  "style": "Colored",
+  "group": "dd80b183",
+  "parlour_only": false
+ },
+ "d9093af3": {
+  "char": "jason",
+  "name": "Small Spider",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "d9d2389e": {
+  "char": "jason",
+  "name": "Cobra",
+  "style": "Shaded",
+  "group": "66c38bd8",
+  "parlour_only": false
+ },
+ "d9eb8871": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "38eb6191",
+  "parlour_only": false
+ },
+ "d9fa7d43": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "5e7a9478",
+  "parlour_only": false
+ },
+ "da111edc": {
+  "char": "lucia",
+  "name": "Tiger Butterfly",
+  "style": null,
+  "group": "02506b97",
+  "parlour_only": true
+ },
+ "da40d3d4": {
+  "char": "jason",
+  "name": "Ad Astra Per Aspera",
+  "style": null,
+  "group": "7195ba91",
+  "parlour_only": true
+ },
+ "da90546a": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "5e7a9478",
+  "parlour_only": false
+ },
+ "daf5130d": {
+  "char": "jason",
+  "name": "Vice Wreath",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "db0bffb6": {
+  "char": "lucia",
+  "name": "Lotus",
+  "style": "Outline",
+  "group": "c3fb9ed2",
+  "parlour_only": false
+ },
+ "db3f3ddc": {
+  "char": "lucia",
+  "name": "Dotted Fan",
+  "style": "Outline",
+  "group": "a599faba",
+  "parlour_only": false
+ },
+ "dbbbc476": {
+  "char": "lucia",
+  "name": "Female Assassin",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "dc474397": {
+  "char": "lucia",
+  "name": "Embellished Design",
+  "style": "Colored",
+  "group": "ff21cfad",
+  "parlour_only": false
+ },
+ "dc6cd1fc": {
+  "char": "jason",
+  "name": "Ship & Anchor",
+  "style": "Colored",
+  "group": "873b4a15",
+  "parlour_only": false
+ },
+ "dc982951": {
+  "char": "jason",
+  "name": "This Too Shall Pass",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "dcc5a958": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "75fa1763",
+  "parlour_only": false
+ },
+ "dcd36259": {
+  "char": "jason",
+  "name": "Scorpion & Skull",
+  "style": null,
+  "group": "7195ba91",
+  "parlour_only": true
+ },
+ "dcddcfee": {
+  "char": "jason",
+  "name": "Duval",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "dd56dbfa": {
+  "char": "jason",
+  "name": "Tribal",
+  "style": "Shaded",
+  "group": "fcacb8f7",
+  "parlour_only": false
+ },
+ "dddd591d": {
+  "char": "lucia",
+  "name": "Flyin' Brian",
+  "style": null,
+  "group": "c6482165",
+  "parlour_only": false
+ },
+ "de8a62b5": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "806f6b7e",
+  "parlour_only": false
+ },
+ "debc90af": {
+  "char": "jason",
+  "name": "Winged Skull",
+  "style": "Colored",
+  "group": "787a3347",
+  "parlour_only": false
+ },
+ "df069d18": {
+  "char": "jason",
+  "name": "Bat Woman",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "dfab263d": {
+  "char": "jason",
+  "name": "Martha & Lyle",
+  "style": null,
+  "group": "f409cb44",
+  "parlour_only": false
+ },
+ "dfb9b30e": {
+  "char": "lucia",
+  "name": "Flower",
+  "style": "Outline",
+  "group": "489b25b7",
+  "parlour_only": false
+ },
+ "e05f6c06": {
+  "char": "jason",
+  "name": "Reaper Head",
+  "style": "Shaded",
+  "group": "b4d29989",
+  "parlour_only": false
+ },
+ "e0674b77": {
+  "char": "lucia",
+  "name": "Flaming Dice",
+  "style": "Colored",
+  "group": "41e14405",
+  "parlour_only": false
+ },
+ "e11a1061": {
+  "char": "jason",
+  "name": "Cherry Blossoms & Clouds",
+  "style": "Outline",
+  "group": "315c2f9c",
+  "parlour_only": false
+ },
+ "e11afee6": {
+  "char": "jason",
+  "name": "Gothic Joyride",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "e18cd810": {
+  "char": "jason",
+  "name": "Chrome Reaper",
+  "style": null,
+  "group": "02506b97",
+  "parlour_only": true
+ },
+ "e1f7c868": {
+  "char": "jason",
+  "name": "Cobra & Skull",
+  "style": null,
+  "group": "02506b97",
+  "parlour_only": true
+ },
+ "e25d1c79": {
+  "char": "jason",
+  "name": "Hooked Fish",
+  "style": "Colored",
+  "group": "33132071",
+  "parlour_only": false
+ },
+ "e293e674": {
+  "char": "jason",
+  "name": "Tribal",
+  "style": "Outline",
+  "group": "fcacb8f7",
+  "parlour_only": false
+ },
+ "e428623e": {
+  "char": "lucia",
+  "name": "Chrome Charm Chain",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "e4aaae20": {
+  "char": "jason",
+  "name": "Nautical Star",
+  "style": "Outline",
+  "group": "a8049acc",
+  "parlour_only": false
+ },
+ "e50e0de3": {
+  "char": "jason",
+  "name": "True Until Death",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "e56ea1ae": {
+  "char": "jason",
+  "name": "Mors Ab Alto",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "e5713183": {
+  "char": "lucia",
+  "name": "Adventurer Patchwork",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "e58902fb": {
+  "char": "jason",
+  "name": "New Beginnings Patchwork",
+  "style": null,
+  "group": "7195ba91",
+  "parlour_only": true
+ },
+ "e610a955": {
+  "char": "lucia",
+  "name": "Three-Eyed Dog Witch",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "e6789d36": {
+  "char": "jason",
+  "name": "Gilded Dagger",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "e6cd04cd": {
+  "char": "lucia",
+  "name": "Trailing Ram Skull",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "e759d275": {
+  "char": "jason",
+  "name": "Beach Pinup",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "e77a393f": {
+  "char": "jason",
+  "name": "Open Heart",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "e7e644ec": {
+  "char": "jason",
+  "name": "Vice City Outline",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "e7efba04": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "a56efbfa",
+  "parlour_only": false
+ },
+ "e80d5518": {
+  "char": "jason",
+  "name": "Cobra",
+  "style": "Colored",
+  "group": "66c38bd8",
+  "parlour_only": false
+ },
+ "e8519fec": {
+  "char": "lucia",
+  "name": "Exploder",
+  "style": null,
+  "group": "a56efbfa",
+  "parlour_only": false
+ },
+ "e86dccee": {
+  "char": "jason",
+  "name": "Barbed Wire Skull",
+  "style": null,
+  "group": "75bfc66b",
+  "parlour_only": true
+ },
+ "e8e8ae61": {
+  "char": "jason",
+  "name": "Diamond",
+  "style": "Shaded",
+  "group": "85650899",
+  "parlour_only": false
+ },
+ "e9091b32": {
+  "char": "lucia",
+  "name": "Dancing with Death Patchwork",
+  "style": null,
+  "group": "7195ba91",
+  "parlour_only": true
+ },
+ "e9a61f04": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "5e7a9478",
+  "parlour_only": false
+ },
+ "ea218cf3": {
+  "char": "lucia",
+  "name": "Liquor is Quicker",
+  "style": null,
+  "group": "2c6f1547",
+  "parlour_only": false
+ },
+ "ea34756c": {
+  "char": "jason",
+  "name": "Life is My Enemy Patchwork",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "ea4dd1a5": {
+  "char": "jason",
+  "name": "Tribal Metal",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "eaa1d92a": {
+  "char": "lucia",
+  "name": "Dagger Through Hearts",
+  "style": "Shaded",
+  "group": "ce966a04",
+  "parlour_only": false
+ },
+ "eb4066b3": {
+  "char": "lucia",
+  "name": "Star Dance",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "eb8021cf": {
+  "char": "jason",
+  "name": "Fatalitas",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "eba8fa2b": {
+  "char": "jason",
+  "name": "Four-Flower Chain",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "ec322cfe": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "38eb6191",
+  "parlour_only": false
+ },
+ "ec4b2478": {
+  "char": "jason",
+  "name": "Gorilla",
+  "style": "Outline",
+  "group": "090cf361",
+  "parlour_only": false
+ },
+ "ec72ce08": {
+  "char": "jason",
+  "name": "Grim Monkey",
+  "style": null,
+  "group": "3300da0b",
+  "parlour_only": true
+ },
+ "ec8c860d": {
+  "char": "lucia",
+  "name": "Night Mandala",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "ecad5f25": {
+  "char": "lucia",
+  "name": "Peacock",
+  "style": "Outline",
+  "group": "d7aedf2d",
+  "parlour_only": false
+ },
+ "ece9acbb": {
+  "char": "lucia",
+  "name": "Barbed Wire",
+  "style": "Outline",
+  "group": "f991a3d2",
+  "parlour_only": false
+ },
+ "ee273028": {
+  "char": "jason",
+  "name": "Hammerhead Shark",
+  "style": "Shaded",
+  "group": "6a0fea78",
+  "parlour_only": false
+ },
+ "f045b84a": {
+  "char": "jason",
+  "name": "Hooked Fish",
+  "style": "Shaded",
+  "group": "33132071",
+  "parlour_only": false
+ },
+ "f05b36e5": {
+  "char": "lucia",
+  "name": "Butterfly Dagger",
+  "style": "Colored",
+  "group": "c91c57e8",
+  "parlour_only": false
+ },
+ "f07a91be": {
+  "char": "lucia",
+  "name": "Swan Song",
+  "style": null,
+  "group": "3300da0b",
+  "parlour_only": true
+ },
+ "f15a973e": {
+  "char": "jason",
+  "name": "Parrot",
+  "style": "Shaded",
+  "group": "3bf3592d",
+  "parlour_only": false
+ },
+ "f19bcdc8": {
+  "char": "jason",
+  "name": "Scorpion",
+  "style": "Colored",
+  "group": "93b2d746",
+  "parlour_only": false
+ },
+ "f1ab0542": {
+  "char": "jason",
+  "name": "Cannonball",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "f1e7bb75": {
+  "char": "jason",
+  "name": "Wings",
+  "style": null,
+  "group": "75bfc66b",
+  "parlour_only": true
+ },
+ "f2cb395b": {
+  "char": "jason",
+  "name": "Deathly Delights",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "f2fb1fc8": {
+  "char": "jason",
+  "name": "Wreath",
+  "style": "Colored",
+  "group": "9d154d21",
+  "parlour_only": false
+ },
+ "f3187c1c": {
+  "char": "lucia",
+  "name": "Mami",
+  "style": null,
+  "group": "2c6f1547",
+  "parlour_only": false
+ },
+ "f36c145d": {
+  "char": "jason",
+  "name": "L Script",
+  "style": null,
+  "group": "75bfc66b",
+  "parlour_only": true
+ },
+ "f420be98": {
+  "char": "lucia",
+  "name": "Ornate Symbol",
+  "style": "Colored",
+  "group": "cfe66a32",
+  "parlour_only": false
+ },
+ "f4fb41e2": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "b44b0c94",
+  "parlour_only": false
+ },
+ "f53b04b7": {
+  "char": "lucia",
+  "name": "Pirate's Voyage",
+  "style": null,
+  "group": "7195ba91",
+  "parlour_only": true
+ },
+ "f559ff05": {
+  "char": "lucia",
+  "name": "Winged Skeletons",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "f64192fa": {
+  "char": "lucia",
+  "name": "Cherries",
+  "style": "Shaded",
+  "group": "f58ed474",
+  "parlour_only": false
+ },
+ "f6d91d40": {
+  "char": "lucia",
+  "name": "Collared Dog",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "f71e3ea2": {
+  "char": "lucia",
+  "name": "Trapped by Grief",
+  "style": null,
+  "group": "3300da0b",
+  "parlour_only": true
+ },
+ "f76b5ecd": {
+  "char": "jason",
+  "name": "Rose",
+  "style": "Shaded",
+  "group": "d4e1ca09",
+  "parlour_only": false
+ },
+ "f776a66c": {
+  "char": "jason",
+  "name": "Together Forever",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "f783db3c": {
+  "char": "jason",
+  "name": "Pharaoh's Horses",
+  "style": null,
+  "group": "b1e75f9c",
+  "parlour_only": true
+ },
+ "f79c593b": {
+  "char": "lucia",
+  "name": "Sad Jester",
+  "style": "Shaded",
+  "group": "f669b663",
+  "parlour_only": false
+ },
+ "f80a9e94": {
+  "char": "lucia",
+  "name": null,
+  "style": null,
+  "group": "b44b0c94",
+  "parlour_only": false
+ },
+ "f819595b": {
+  "char": "jason",
+  "name": "Folklore Frog Patchwork",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "f82b5bf7": {
+  "char": "lucia",
+  "name": "Demon Knight",
+  "style": null,
+  "group": "806f6b7e",
+  "parlour_only": false
+ },
+ "f837bf7b": {
+  "char": "lucia",
+  "name": "Life's a Gamble",
+  "style": "Outline",
+  "group": "c1399b7a",
+  "parlour_only": false
+ },
+ "f854f529": {
+  "char": "lucia",
+  "name": "Sky Battle",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "f9297892": {
+  "char": "lucia",
+  "name": "Vanity",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "f9551eb8": {
+  "char": "lucia",
+  "name": "Every Sinner, Every Saint",
+  "style": null,
+  "group": "dbc181ad",
+  "parlour_only": true
+ },
+ "f95b8c2f": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "b44b0c94",
+  "parlour_only": false
+ },
+ "faf7ed59": {
+  "char": "jason",
+  "name": "Irezumi Waves",
+  "style": "Outline",
+  "group": "f4a21431",
+  "parlour_only": false
+ },
+ "fb5899c7": {
+  "char": "lucia",
+  "name": "Butterfly",
+  "style": "Shaded",
+  "group": "9d2df35b",
+  "parlour_only": false
+ },
+ "fb7850e1": {
+  "char": "lucia",
+  "name": "Rose",
+  "style": "Colored",
+  "group": "e86d1601",
+  "parlour_only": false
+ },
+ "fc49f8a5": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "5e7a9478",
+  "parlour_only": false
+ },
+ "fc4a2a23": {
+  "char": "jason",
+  "name": "Stacked Skulls",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "fc4fc011": {
+  "char": "lucia",
+  "name": "Crystal Pendant",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "fcefeebf": {
+  "char": "lucia",
+  "name": "Budding Rose",
+  "style": null,
+  "group": "75bfc66b",
+  "parlour_only": true
+ },
+ "fd092e82": {
+  "char": "jason",
+  "name": "Love Will Be There",
+  "style": null,
+  "group": "4fae02bc",
+  "parlour_only": true
+ },
+ "fd639d5a": {
+  "char": "lucia",
+  "name": "Relentless Script",
+  "style": "Outline",
+  "group": "f5e6b551",
+  "parlour_only": false
+ },
+ "fdb554f1": {
+  "char": "lucia",
+  "name": "Beauty",
+  "style": null,
+  "group": "23fafe2d",
+  "parlour_only": true
+ },
+ "fded40bf": {
+  "char": "jason",
+  "name": "Flaming Patchwork",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "fdfa2c18": {
+  "char": "lucia",
+  "name": "Smoking Floral",
+  "style": null,
+  "group": "a32be470",
+  "parlour_only": true
+ },
+ "fe17f8a4": {
+  "char": "lucia",
+  "name": "Drama Masks",
+  "style": "Colored",
+  "group": "e4b712fe",
+  "parlour_only": false
+ },
+ "fe87a162": {
+  "char": "jason",
+  "name": null,
+  "style": null,
+  "group": "5e7a9478",
+  "parlour_only": false
+ },
+ "fe99d855": {
+  "char": "jason",
+  "name": "Alligator",
+  "style": "Outline",
+  "group": "3d2a6968",
+  "parlour_only": false
+ },
+ "fedc4781": {
+  "char": "jason",
+  "name": "Life Sentence",
+  "style": null,
+  "group": "6472658c",
+  "parlour_only": true
+ },
+ "ff5b6947": {
+  "char": "jason",
+  "name": "Scorpion",
+  "style": "Shaded",
+  "group": "93b2d746",
+  "parlour_only": false
+ },
+ "ff9b207a": {
+  "char": "jason",
+  "name": "Tribal",
+  "style": "Colored",
+  "group": "fcacb8f7",
+  "parlour_only": false
+ },
+ "ffc3f843": {
+  "char": "jason",
+  "name": "Paradise",
+  "style": "Colored",
+  "group": "e1fe947e",
+  "parlour_only": false
+ }
+}
