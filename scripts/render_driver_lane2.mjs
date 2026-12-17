@@ -5,6 +5,7 @@ import {join, resolve, extname} from 'node:path';
 const ROOT = resolve('..'), REPO = resolve('../../save-garage-src');
 const TYPES={'.html':'text/html','.js':'text/javascript','.mjs':'text/javascript','.glb':'model/gltf-binary','.json':'application/json','.png':'image/png'};
 const srv=http.createServer((q,s)=>{
+ if(q.method==='POST'&&q.url.startsWith('/save')){let b='';q.on('data',c=>b+=c);q.on('end',()=>{const name=new URL(q.url,'http://x').searchParams.get('name');mkdirSync('../fixed_final',{recursive:true});writeFileSync('../fixed_final/'+name+'.png',Buffer.from(b.split(',')[1],'base64'));s.end('OK');});return;}
  const p=decodeURIComponent(new URL(q.url,'http://x').pathname);
  let f='';
  if(p==='/') f=join(ROOT,'lane2/render_page_lane2.html');
@@ -48,10 +49,9 @@ for(const [name,base,donor,hair,pose,layers] of MODELS){
  if(only.length&&!only.includes(name))continue;
  for(const view of ['front','back','side']){
   const TINTS={zaria_luckett:[178,168,168],bae_luxe:[178,168,168],roxy:[178,168,168],sexyy_red:[178,168,168],mandy:[237,237,247],vicki:[245,252,255],valentina:[237,237,247]};
-  const cfg={base,donor,hair,pose,view,tint:TINTS[name]||null,layers:layers||{upper:'b4d9d470',lower:'e0622b84',head:'c31870ed',eyes:'c31870ed',teeth:'c31870ed',lashes:'c31870ed'}};
+  const cfg={name:name+'_'+view,base,donor:process.env.NODONOR?null:donor,hair,pose,view,tint:TINTS[name]||null,layers:layers||{upper:'b4d9d470',lower:'e0622b84',head:'c31870ed',eyes:'c31870ed',teeth:'c31870ed',lashes:'c31870ed'}};
   const d=await js(`renderModel(${JSON.stringify(cfg)}).catch(e=>'ERR '+e.message+' '+e.stack)`);
-  if(!d||!String(d).startsWith('data:image')){console.error('FAIL',name,view,String(d).slice(0,300));continue;}
-  writeFileSync(`../fixed_final/${name}_${view}.png`,Buffer.from(String(d).split(',')[1],'base64'));
+  if(d!=='OK'){console.error('FAIL',name,view,String(d).slice(0,300));continue;}
   console.log('DONE',name,view);
  }
 }
