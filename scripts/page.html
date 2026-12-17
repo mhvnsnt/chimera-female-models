@@ -1,0 +1,71 @@
+<!doctype html><html><head><meta charset="utf-8"><title>models</title>
+<script type="importmap">{"imports":{"three":"/ui/vendor/three/build/three.module.min.js","three/addons/":"/ui/vendor/three/examples/jsm/"}}</script>
+<style>html,body{margin:0;background:#232327}#h{width:600px;height:900px;position:relative}</style></head>
+<body><div id="h"></div>
+<script type="module">
+import * as THREE from 'three';
+import {Viewer} from '/ui/viewer3d.js';
+const v = new Viewer(document.getElementById('h'), {view:[0,0.02,1], quality:'web', floor:false, lights:'studio'});
+v.renderer.setPixelRatio(1); v.resize(); if(v.controls)v.controls.enableDamping=false; if(v.key)v.key.castShadow=false;
+window._v = v;
+window.inventory = () => {
+  const out=[];
+  v.root.traverse(o=>{ if(o.isMesh||o.isLineSegments||o.isLine) out.push({name:o.name, type:o.type, visible:o.visible,
+    mats:[].concat(o.material||[]).map(m=>m.name), tris:o.geometry?.index?o.geometry.index.count/3:(o.geometry?.attributes?.position?.count||0)/3}); });
+  return out;
+};
+window.renderModel = async (cfg) => {
+  await v.loadBase({url:'/assets/'+cfg.base, meshopt:true}, {meshLayers:cfg.layers||{}});
+  if (cfg.donor) {
+    await v.setSlot('donorbody', {url:'/assets/'+cfg.donor, meshopt:true}, {tint:cfg.tint||null});
+    const slot = v.slots.get('donorbody');
+    const donorMeshes = new Set();
+    slot.root.traverse(o=>{ if(o.isMesh) donorMeshes.add(o); });
+    v.root.traverse(o=>{
+      if(!o.isMesh) return;
+      const mats=[].concat(o.material||[]).map(m=>m.name||'');
+      const isBody = mats.some(m=>/^(78189d|5e93d7|974fad)/.test(m));
+      if (donorMeshes.has(o)) o.visible = mats.some(m=>/^(5e93d7|974fad)/.test(m));
+      else if (isBody) o.visible = false;
+    });
+    window._donorMeshes = donorMeshes;
+  }
+  if (cfg.hair) await v.setSlot('base-hair', {url:'/assets/'+cfg.hair, meshopt:true}, {});
+  v.setPose(null,false);
+  // cull() resets visibility from sgHidden; re-apply donor visibility after
+  if (window._donorMeshes) v.root.traverse(o=>{
+    if(!o.isMesh) return;
+    const mats=[].concat(o.material||[]).map(m=>m.name||'');
+    if (window._donorMeshes.has(o)) o.visible = mats.some(m=>/^(5e93d7|974fad)/.test(m));
+    else if (mats.some(m=>/^(78189d|5e93d7|974fad)/.test(m))) o.visible=false;
+  });
+  v.frame();
+  return await window._shot(cfg);
+};
+window._shot = async (cfg) => {
+  v.root.updateMatrixWorld(true);
+  const home = v.home ? v.home.target.clone() : new THREE.Vector3(0,0.86,0);
+  const headB = v.base?.bones?.get('SKEL_Head');
+  const head = headB ? headB.getWorldPosition(new THREE.Vector3()) : home.clone().add(new THREE.Vector3(0,0.72,0));
+  console.log('HOME',home.toArray(),'HEAD',head.toArray());
+  const views = {
+    front:{c:home, d:[0,0.01,1], dist:3.6},
+    back:{c:home, d:[0,0.01,-1], dist:3.6},
+    side:{c:home, d:[1,0.01,0], dist:3.6},
+    face:{c:head.clone().add(new THREE.Vector3(0,0.06,0)), d:[0.12,0.03,1], dist:0.62},
+    chest:{c:home.clone().add(new THREE.Vector3(0,0.46,0)), d:[0.1,0.02,1], dist:0.9},
+    hips:{c:home.clone().add(new THREE.Vector3(0,0.06,0)), d:[0.35,0.05,-1], dist:1.0},
+    pelvis:{c:home.clone().add(new THREE.Vector3(0,0.02,0)), d:[0.15,0.08,1], dist:0.85},
+    thigh:{c:home.clone().add(new THREE.Vector3(0,-0.18,0)), d:[0.3,0.05,1], dist:0.9},
+  };
+  const s = views[cfg.view] || views.front;
+  const dir = new THREE.Vector3(...s.d).normalize();
+  v.camera.near=0.02; v.camera.far=50; v.camera.updateProjectionMatrix();
+  if (v.controls){ v.controls.minDistance=0; v.controls.maxDistance=Infinity; }
+  v.camera.position.copy(s.c).addScaledVector(dir, s.dist);
+  if (v.controls){ v.controls.target.copy(s.c); v.controls.update(); } else v.camera.lookAt(s.c);
+  v.render();
+  return 'OK';
+};
+document.title='READY';
+</script></body></html>
