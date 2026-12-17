@@ -7,6 +7,10 @@ import json, os
 from PIL import Image, ImageDraw, ImageFont
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(BASE, 'fixed_final')
+HQ = os.path.join(BASE, 'source_true', 'hq')
+def srcpath(key, view):
+    hq = os.path.join(HQ, f'{key}_{view}.png')
+    return hq if os.path.exists(hq) else os.path.join(SRC, f'{key}_{view}.png')
 OUT = os.path.join(BASE, 'final'); IND = os.path.join(OUT, 'individual')
 os.makedirs(IND, exist_ok=True)
 meas = json.load(open(os.path.join(BASE, 'measurements.json')))
@@ -27,7 +31,7 @@ def stats(key):
 missing = []
 for key, name in MODELS:
     for view in ['front','back','side']:
-        p = os.path.join(SRC, f'{key}_{view}.png')
+        p = srcpath(key, view)
         if not os.path.exists(p): missing.append(p); continue
         im = Image.open(p).convert('RGBA')
         bg = Image.new('RGBA', im.size, (35,35,40,255)); bg.alpha_composite(im)
@@ -42,12 +46,12 @@ for key, name in MODELS:
 # sheets: 5/4/4 models, front+back pairs at native aspect, big labels
 groups = [MODELS[0:5], MODELS[5:9], MODELS[9:13]]
 for si, group in enumerate(groups):
-    cell_w, cell_h, bar = 416, 624, 170  # half-scale native 832x1248, aspect kept
+    cell_w, cell_h, bar = 416, 624, 205  # half-scale native 832x1248, aspect kept
     sheet = Image.new('RGB', (len(group)*cell_w*2, cell_h+bar), (18,18,22))
     d = ImageDraw.Draw(sheet)
     for i,(key,name) in enumerate(group):
         for j,view in enumerate(['front','back']):
-            p = os.path.join(SRC, f'{key}_{view}.png')
+            p = srcpath(key, view)
             if not os.path.exists(p): continue
             _im = Image.open(p).convert('RGBA')
             _bg = Image.new('RGBA', _im.size, (35,35,40,255)); _bg.alpha_composite(_im)
