@@ -38,7 +38,7 @@ window.renderModel = async (cfg) => {
       if (!o.isMesh) return;
       const mats = [].concat(o.material||[]).map(m=>m.name||'');
       if (donorMeshes.has(o)) {
-        o.visible = mats.some(m=>/^(5e93d7|974fad)/.test(m));
+        o.visible = mats.some(m=>/^(5e93d7|974fad|8b7706)/.test(m));
       } else if (mats.some(m=>/^(78189d|5e93d7|974fad)/.test(m))) {
         o.visible = false;
       }
@@ -51,16 +51,24 @@ window.renderModel = async (cfg) => {
     const pose = await (await fetch('/assets/'+cfg.pose)).json();
     v.setPose(pose);
   }
+  if (window._donorMeshes) window._donorMeshes.forEach(o=>{ [].concat(o.material||[]).forEach(m=>{ m.transparent=false; m.alphaTest=0; m.side=2; if(m.map) console.log('DONORMAP',m.name,m.map.image&&m.map.image.width); m.needsUpdate=true; }); });
   console.log("t",Date.now(),"cull"); v.cull(); console.log("t",Date.now(),"culled");
   if (window._donorMeshes) v.root.traverse(o => {
     if (!o.isMesh) return;
     const mats = [].concat(o.material||[]).map(m=>m.name||'');
-    if (window._donorMeshes.has(o)) o.visible = mats.some(m=>/^(5e93d7|974fad)/.test(m));
+    if (window._donorMeshes.has(o)) o.visible = mats.some(m=>/^(5e93d7|974fad|8b7706)/.test(m));
     else if (mats.some(m=>/^(78189d|5e93d7|974fad)/.test(m))) o.visible = false;
   });
+  if (window._donorMeshes) v.root.traverse(o => {
+    if (!o.isMesh || window._donorMeshes.has(o)) return;
+    const mats = [].concat(o.material||[]).map(m=>m.name||'');
+    const keep = mats.some(m=>/^(cabdb7|a7f910|d4688e)/.test(m)) || /^(hair|brows)/.test(o.name);
+    if (!keep && mats.length && mats[0]) o.visible = false;
+  });
+  v.root.traverse(o=>{ if(o.isMesh) console.log('MATDUMP', o.name, [].concat(o.material||[]).map(m=>m.name).join(','), 'vis='+o.visible, 'donor='+(window._donorMeshes?window._donorMeshes.has(o):'?')); });
   return await window._shot(cfg);
 };
-window._shot = async (cfg) => {
+window._shot = async (cfg) => { window._cfg = cfg;
   v.root.updateMatrixWorld(true);
   const c = new THREE.Vector3(0, -0.15, 0);
   const dist = 3.6;
@@ -75,7 +83,9 @@ window._shot = async (cfg) => {
   console.log("t",Date.now(),"render1"); v.render(); console.log("t",Date.now(),"rendered1");
   await new Promise(r=>setTimeout(r,300));
   v.render();
-  return v.renderer.domElement.toDataURL('image/png');
+  const data = v.renderer.domElement.toDataURL('image/png');
+  const r = await fetch('/save?name='+encodeURIComponent(cfg.name), {method:'POST', body:data});
+  return await r.text();
 };
 document.title = 'READY';
 </script></body></html>
