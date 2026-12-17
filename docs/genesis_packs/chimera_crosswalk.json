@@ -1,0 +1,378 @@
+{
+ "generated": "2026-12-17",
+ "WARNING": "EQUIVALENTS / MEASUREMENTS ONLY. DAZ morphs do NOT transfer into a GTA save. Chimera/Lucia bodies are bone-TRS slider kits (35 controls, zero morph targets, REPOS_AUDIT.md); a Genesis dial cannot be applied to them or written into Save Garage. This file maps what a dial DOES (direction of bust/waist/hip/thigh change) to the closest chimera slider names so a look can be approximated with sliders, or a dialed Genesis body can be measured against chimera data/measurements.json targets. Slider names marked (plausible) are inferred from the audit's examples (Chest: volume, Weight: butt, Butt: shape, gcbreasts/gcplasticbreasts poses) and are NOT verified against bodysliders.json; unmarked names are quoted in REPOS_AUDIT.md.",
+ "chimera_reference": {
+  "slider_count": 35,
+  "format": "bone-TRS kits per step (catalogue/source/bodysliders.json); name->amount maps in data/npc_slider_values.json + data/preset_slider_values.json",
+  "measurements": "data/measurements.json: height + bust/waist/hip/thigh width/depth/circumference",
+  "breast_bones": [
+   "SEC_L_Full_Breast",
+   "SEC_R_Full_Breast",
+   "SEC_L_Mid_Breast",
+   "SEC_R_Mid_Breast",
+   "PH_L_Breast",
+   "PH_R_Breast"
+  ],
+  "breast_animation_equivalent": "ac_breast_animation.json curve driving SEC/PH breast bones (rotation, sign/axis re-check needed) — animation only, not a save value"
+ },
+ "crosswalk": [
+  {
+   "genesis_dial": "Fitness base body morph",
+   "dial_id": "Fitness base body morph-0xa615922",
+   "pack": "renderhub-fitness-body-morph-g8",
+   "generation": "Genesis 8 Female",
+   "dial_range": [
+    0,
+    1
+   ],
+   "chimera_slider_equivalents": [
+    "Weight: overall (plausible)",
+    "Muscle: overall (plausible)"
+   ],
+   "measurement_delta_direction": "bust/waist/hip/thigh all increase, waist least (athletic base); dial 0->1 = lean default to fitness build",
+   "found_in_extracted_packs": true
+  },
+  {
+   "genesis_dial": "Fitness Fake Boobs Morph",
+   "dial_id": "Fitness Fake Boobs Morph",
+   "pack": "renderhub-fitness-body-morph-g8",
+   "generation": "Genesis 8 Female",
+   "dial_range": [
+    0,
+    1
+   ],
+   "chimera_slider_equivalents": [
+    "Chest: volume",
+    "Breasts: plastic (gcplasticbreasts pose)"
+   ],
+   "measurement_delta_direction": "bust circumference/depth up strongly, waist/hip unchanged",
+   "found_in_extracted_packs": true
+  },
+  {
+   "genesis_dial": "Fitness Fake Butts Morph",
+   "dial_id": "Fitness Fake Butts Morph",
+   "pack": "renderhub-fitness-body-morph-g8",
+   "generation": "Genesis 8 Female",
+   "dial_range": [
+    0,
+    1
+   ],
+   "chimera_slider_equivalents": [
+    "Butt: shape",
+    "Weight: butt"
+   ],
+   "measurement_delta_direction": "hip circumference/depth up, waist unchanged",
+   "found_in_extracted_packs": true
+  },
+  {
+   "genesis_dial": "BREAST IMPLANT 00",
+   "dial_id": "BREAST IMPLANT 00",
+   "pack": "renderhub-breast-implants-g9",
+   "generation": "Genesis 9",
+   "dial_range": [
+    0,
+    1
+   ],
+   "chimera_slider_equivalents": [
+    "Chest: volume",
+    "Breasts: plastic (gcplasticbreasts pose)"
+   ],
+   "measurement_delta_direction": "bust up (smallest implant step)",
+   "found_in_extracted_packs": true
+  },
+  {
+   "genesis_dial": "BREAST IMPLANT 01",
+   "dial_id": "BREAST IMPLANT 01",
+   "pack": "renderhub-breast-implants-g9",
+   "generation": "Genesis 9",
+   "dial_range": [
+    0,
+    1
+   ],
+   "chimera_slider_equivalents": [
+    "Chest: volume",
+    "Breasts: plastic (gcplasticbreasts pose)"
+   ],
+   "measurement_delta_direction": "bust up",
+   "found_in_extracted_packs": true
+  },
+  {
+   "genesis_dial": "BREAST IMPLANT 02",
+   "dial_id": "BREAST IMPLANT 02",
+   "pack": "renderhub-breast-implants-g9",
+   "generation": "Genesis 9",
+   "dial_range": [
+    0,
+    1
+   ],
+   "chimera_slider_equivalents": [
+    "Chest: volume",
+    "Breasts: plastic (gcplasticbreasts pose)"
+   ],
+   "measurement_delta_direction": "bust up more",
+   "found_in_extracted_packs": true
+  },
+  {
+   "genesis_dial": "BREAST IMPLANT 03",
+   "dial_id": "BREAST IMPLANT 03",
+   "pack": "renderhub-breast-implants-g9",
+   "generation": "Genesis 9",
+   "dial_range": [
+    0,
+    1
+   ],
+   "chimera_slider_equivalents": [
+    "Chest: volume",
+    "Breasts: plastic (gcplasticbreasts pose)"
+   ],
+   "measurement_delta_direction": "bust up more",
+   "found_in_extracted_packs": true
+  },
+  {
+   "genesis_dial": "BREAST IMPLANT 04",
+   "dial_id": "BREAST IMPLANT 04",
+   "pack": "renderhub-breast-implants-g9",
+   "generation": "Genesis 9",
+   "dial_range": [
+    0,
+    1
+   ],
+   "chimera_slider_equivalents": [
+    "Chest: volume",
+    "Breasts: plastic (gcplasticbreasts pose)"
+   ],
+   "measurement_delta_direction": "bust up more",
+   "found_in_extracted_packs": true
+  },
+  {
+   "genesis_dial": "BREAST IMPLANT 05",
+   "dial_id": "BREAST IMPLANT 05",
+   "pack": "renderhub-breast-implants-g9",
+   "generation": "Genesis 9",
+   "dial_range": [
+    0,
+    1
+   ],
+   "chimera_slider_equivalents": [
+    "Chest: volume (max step)",
+    "Breasts: plastic (gcplasticbreasts pose)"
+   ],
+   "measurement_delta_direction": "bust up most (densest morph, max delta 16.5cm); preset dial 0.931 not 1",
+   "found_in_extracted_packs": true
+  },
+  {
+   "genesis_dial": "BREAST IMPLANT 06",
+   "dial_id": "IMPLANTS",
+   "pack": "renderhub-breast-implants-g9",
+   "generation": "Genesis 9",
+   "dial_range": [
+    0,
+    1
+   ],
+   "chimera_slider_equivalents": [
+    "Chest: volume (max step)",
+    "Breasts: plastic (gcplasticbreasts pose)"
+   ],
+   "measurement_delta_direction": "bust up large; NOTE dsf id is 'IMPLANTS' while preset sets 'BREAST IMPLANT 06'",
+   "found_in_extracted_packs": true
+  },
+  {
+   "genesis_dial": "Big 1",
+   "dial_id": "Big 1",
+   "pack": "renderhub-clothed-chest-morphs-g9",
+   "generation": "Genesis 9",
+   "dial_range": [
+    0,
+    1
+   ],
+   "chimera_slider_equivalents": [
+    "Chest: volume"
+   ],
+   "measurement_delta_direction": "bust up, clothed silhouette (use Big1<Big2<Big3 as size steps; Heavier = lower hang, Cinch Center = cleavage, Size Adjust -1..0 trims down)",
+   "found_in_extracted_packs": true
+  },
+  {
+   "genesis_dial": "Big 2",
+   "dial_id": "Big 2",
+   "pack": "renderhub-clothed-chest-morphs-g9",
+   "generation": "Genesis 9",
+   "dial_range": [
+    0,
+    1
+   ],
+   "chimera_slider_equivalents": [
+    "Chest: volume"
+   ],
+   "measurement_delta_direction": "bust up more than Big 1",
+   "found_in_extracted_packs": true
+  },
+  {
+   "genesis_dial": "Big 3",
+   "dial_id": "Big 3",
+   "pack": "renderhub-clothed-chest-morphs-g9",
+   "generation": "Genesis 9",
+   "dial_range": [
+    0,
+    1
+   ],
+   "chimera_slider_equivalents": [
+    "Chest: volume (max step)"
+   ],
+   "measurement_delta_direction": "bust up most (max delta 15.1cm)",
+   "found_in_extracted_packs": true
+  },
+  {
+   "genesis_dial": "g9 femenine big  boobs",
+   "dial_id": "g9 femenine boobs",
+   "pack": "renderhub-3-morphs-for-g9-kemel",
+   "generation": "Genesis 9",
+   "dial_range": [
+    0,
+    1
+   ],
+   "chimera_slider_equivalents": [
+    "Chest: volume",
+    "Breasts: natural (gcbreasts pose)"
+   ],
+   "measurement_delta_direction": "bust up strongly (max delta 10.8cm), natural shape",
+   "found_in_extracted_packs": true
+  },
+  {
+   "genesis_dial": "g9 femenine thick booty",
+   "dial_id": "g9 femenine thick booty",
+   "pack": "renderhub-3-morphs-for-g9-kemel",
+   "generation": "Genesis 9",
+   "dial_range": [
+    -0.3,
+    1
+   ],
+   "chimera_slider_equivalents": [
+    "Butt: shape",
+    "Weight: butt",
+    "Hip: width (plausible)"
+   ],
+   "measurement_delta_direction": "hip/thigh up (max delta 8.3cm); dial min -0.3 trims below base",
+   "found_in_extracted_packs": true
+  },
+  {
+   "genesis_dial": "fem saria",
+   "dial_id": "fem saria",
+   "pack": "renderhub-3-morphs-for-g9-kemel",
+   "generation": "Genesis 9",
+   "dial_range": [
+    0,
+    1
+   ],
+   "chimera_slider_equivalents": [
+    "(full-body character — no single slider; match by measurements)"
+   ],
+   "measurement_delta_direction": "whole-body character shape; match bust/waist/hip/thigh measurements, not a slider",
+   "found_in_extracted_packs": true
+  },
+  {
+   "genesis_dial": "Amana",
+   "dial_id": "Amana",
+   "pack": "renderhub-amana-morph-g9",
+   "generation": "Genesis 9",
+   "dial_range": [
+    -1,
+    1
+   ],
+   "chimera_slider_equivalents": [
+    "(full-body character — no single slider; match by measurements)"
+   ],
+   "measurement_delta_direction": "whole-body character shape, dial -1..1; match measurements",
+   "found_in_extracted_packs": true
+  },
+  {
+   "genesis_dial": "Samantha Body Morph",
+   "dial_id": "Samantha Body Morph-0xa9a7b45",
+   "pack": "renderhub-vfox-samantha-genesis-8-female",
+   "generation": "Genesis 8 Female",
+   "dial_range": [
+    0,
+    1
+   ],
+   "chimera_slider_equivalents": [
+    "(full-body character — match by measurements)"
+   ],
+   "measurement_delta_direction": "whole-body character shape, G8F version",
+   "found_in_extracted_packs": true
+  },
+  {
+   "genesis_dial": "Samantha Body Morph",
+   "dial_id": "Samantha Body Morph-0xa9a7f48",
+   "pack": "renderhub-vfox-samantha-genesis-9",
+   "generation": "Genesis 9",
+   "dial_range": [
+    0,
+    1
+   ],
+   "chimera_slider_equivalents": [
+    "(full-body character — match by measurements)"
+   ],
+   "measurement_delta_direction": "whole-body character shape, G9 version",
+   "found_in_extracted_packs": true
+  },
+  {
+   "genesis_dial": "Samantha Head Morph",
+   "dial_id": "Samantha Head Morph-0xa9a7b45",
+   "pack": "renderhub-vfox-samantha-genesis-8-female",
+   "generation": "Genesis 8 Female",
+   "dial_range": [
+    0,
+    1
+   ],
+   "chimera_slider_equivalents": [
+    "(head/face — no body slider equivalent)"
+   ],
+   "measurement_delta_direction": "head shape only G8F; no GTA body-slider equivalent",
+   "found_in_extracted_packs": true
+  },
+  {
+   "genesis_dial": "Samantha Head Morph",
+   "dial_id": "Samantha Head Morph-0xa9a7f48",
+   "pack": "renderhub-vfox-samantha-genesis-9",
+   "generation": "Genesis 9",
+   "dial_range": [
+    0,
+    1
+   ],
+   "chimera_slider_equivalents": [
+    "(head/face — no body slider equivalent)"
+   ],
+   "measurement_delta_direction": "head shape only G9; no GTA body-slider equivalent",
+   "found_in_extracted_packs": true
+  },
+  {
+   "genesis_dial": "Ginzyu Body",
+   "dial_id": "Ginzyu Body-0xaa96ac9",
+   "pack": "renderhub-ginzyu-genesis-8-female",
+   "generation": "Genesis 8 Female",
+   "dial_range": [
+    0,
+    1
+   ],
+   "chimera_slider_equivalents": [
+    "(full-body character — match by measurements)"
+   ],
+   "measurement_delta_direction": "whole-body character shape G8F",
+   "found_in_extracted_packs": true
+  },
+  {
+   "genesis_dial": "Ginzyu Head",
+   "dial_id": "Ginzyu Head-0xaa96a82",
+   "pack": "renderhub-ginzyu-genesis-8-female",
+   "generation": "Genesis 8 Female",
+   "dial_range": [
+    0,
+    1
+   ],
+   "chimera_slider_equivalents": [
+    "(head/face — no body slider equivalent)"
+   ],
+   "measurement_delta_direction": "head shape only",
+   "found_in_extracted_packs": true
+  }
+ ]
+}
