@@ -1,0 +1,81 @@
+<!doctype html><html><head><meta charset="utf-8"><title>models</title>
+<script type="importmap">{"imports":{"three":"/ui/vendor/three/build/three.module.min.js","three/addons/":"/ui/vendor/three/examples/jsm/"}}</script>
+<style>html,body{margin:0;background:#232327}#h{width:640px;height:960px;position:relative}</style></head>
+<body><div id="h"></div>
+<script type="module">
+import * as THREE from 'three';
+import {Viewer} from '/ui/viewer3d.js';
+const v = new Viewer(document.getElementById('h'), {view:[0,0.02,1], quality:'web', floor:false, lights:'studio'});
+v.renderer.setPixelRatio(1.5); v.resize();
+window._cur = null;
+window.renderModel = async (cfg) => {
+  const key = cfg.base + '|' + cfg.donor + '|' + cfg.pose;
+  if (window._cur === key) { return await window._shot(cfg); }
+  window._cur = key;
+  console.log("t",Date.now(),"base");
+  await v.loadBase({url:'/assets/'+cfg.base, meshopt:true}, {meshLayers:cfg.layers||{}});
+  console.log("t",Date.now(),"donor");
+  if (cfg.donor) {
+    await v.setSlot('donorbody', {url:'/assets/'+cfg.donor, meshopt:true}, {tint:cfg.tint||null});
+    // hide NPC cut upper/lower + donor head/eyes/teeth: keep donor upper/lower only from donor slot
+    v.root.traverse(o => {
+      if (!o.isMesh) return;
+      const mats = [].concat(o.material||[]).map(m=>m.name||'');
+      const isCut = mats.some(m=>/^(78189d|5e93d7|974fad)/.test(m));
+      o.userData._cut = isCut;
+    });
+    // donor slot meshes: identify by slot root
+    const slot = v.slots?.get ? v.slots.get('donorbody') : null;
+    window._donorMeshes = new Set(); const donorMeshes = window._donorMeshes;
+    const findSlot = () => {
+      let found=null;
+      v.root.traverse(o=>{ if(o.userData && o.userData.slot==='donorbody') found=o; });
+      return found;
+    };
+    const sroot = slot?.root || slot?.obj || findSlot();
+    if (sroot) sroot.traverse(o=>{ if(o.isMesh) donorMeshes.add(o); });
+    v.root.traverse(o => {
+      if (!o.isMesh) return;
+      const mats = [].concat(o.material||[]).map(m=>m.name||'');
+      if (donorMeshes.has(o)) {
+        o.visible = mats.some(m=>/^(5e93d7|974fad)/.test(m));
+      } else if (mats.some(m=>/^(78189d|5e93d7|974fad)/.test(m))) {
+        o.visible = false;
+      }
+    });
+  }
+  console.log("t",Date.now(),"hair");
+  if (cfg.hair) await v.setSlot('hair', {url:'/assets/'+cfg.hair, meshopt:true}, {});
+  console.log("t",Date.now(),"pose");
+  if (cfg.pose) {
+    const pose = await (await fetch('/assets/'+cfg.pose)).json();
+    v.setPose(pose);
+  }
+  console.log("t",Date.now(),"cull"); v.cull(); console.log("t",Date.now(),"culled");
+  if (window._donorMeshes) v.root.traverse(o => {
+    if (!o.isMesh) return;
+    const mats = [].concat(o.material||[]).map(m=>m.name||'');
+    if (window._donorMeshes.has(o)) o.visible = mats.some(m=>/^(5e93d7|974fad)/.test(m));
+    else if (mats.some(m=>/^(78189d|5e93d7|974fad)/.test(m))) o.visible = false;
+  });
+  return await window._shot(cfg);
+};
+window._shot = async (cfg) => {
+  v.root.updateMatrixWorld(true);
+  const c = new THREE.Vector3(0, -0.15, 0);
+  const dist = 3.6;
+  v.camera.near = 0.1; v.camera.far = 50; v.camera.updateProjectionMatrix();
+  if (v.controls) { v.controls.minDistance = 0; v.controls.maxDistance = Infinity; }
+  const dir = cfg.view==='back' ? new THREE.Vector3(0,0.02,-1)
+            : cfg.view==='side' ? new THREE.Vector3(1,0.02,0)
+            : new THREE.Vector3(0,0.02,1);
+  v.camera.position.copy(c).addScaledVector(dir.normalize(), dist);
+  if (v.controls) { v.controls.target.copy(c); v.controls.update(); }
+  else v.camera.lookAt(c);
+  console.log("t",Date.now(),"render1"); v.render(); console.log("t",Date.now(),"rendered1");
+  await new Promise(r=>setTimeout(r,300));
+  v.render();
+  return v.renderer.domElement.toDataURL('image/png');
+};
+document.title = 'READY';
+</script></body></html>

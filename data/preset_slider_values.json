@@ -1,0 +1,18 @@
+{
+ "lucia_max_butt": {
+  "Butt: shape": 1.0,
+  "Weight: butt": 1.0,
+  "Muscle: butt": 1.0,
+  "Weight: hip": 1.0,
+  "Muscle: hip": 1.0,
+  "Thigh: upper width": 1.0,
+  "Weight: thigh": 1.0,
+  "Muscle: thigh": 1.0
+ },
+ "lucia_max_bust": {
+  "Chest: volume": 1.0,
+  "Weight: chest": 1.0,
+  "Muscle: chest": 1.0,
+  "Chest: lift": 0.4
+ }
+}
